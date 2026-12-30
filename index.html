@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pawnshop: my photo is 38 chess games</title>
+<meta name="description" content="Hides a picture or a small file in the moves of legal chess games, and gets it back.">
+<link rel="icon" href="pictures/pawn.svg">
+<link rel="stylesheet" href="style.css">
+<header>
+  <img src="pictures/pawn.svg" alt="" width="52" height="52">
+  <h1>Pawnshop <small>by Berat Yurgiden</small></h1>
+  <nav role="tablist">
+    <button role="tab" id="tab-hide" aria-controls="hide" aria-selected="true">Hide</button>
+    <button role="tab" id="tab-back" aria-controls="back" aria-selected="false">Get back</button>
+  </nav>
+</header>
+<main>
+  <section class="side">
+    <div id="hide" role="tabpanel" aria-labelledby="tab-hide">
+      <h2>Hand over a picture</h2>
+      <p>It leaves as chess games. Any other small file works too.</p>
+      <div class="row">
+        <label class="button main">Choose a file<input type="file" id="pick"></label>
+        <button id="sample">Use Nod</button>
+      </div>
+      <div class="row fields">
+        <label>Dots <select id="size"><option value="32">32 × 32</option><option value="64" selected>64 × 64</option><option value="96">96 × 96</option><option value="128">128 × 128</option></select></label>
+        <label>Password <input type="password" id="password" placeholder="none" autocomplete="off"></label>
+      </div>
+      <div id="done" hidden>
+        <div class="row">
+          <button id="copy-one" class="main">Copy this game</button>
+          <button id="copy-all">Copy all</button>
+          <button id="save">Save as .pgn</button>
+        </div>
+        <p>Paste a game into <a href="https://www.chess.com/analysis" target="_blank" rel="noopener">chess.com's analysis board</a> and it opens like any other.</p>
+      </div>
+    </div>
+    <div id="back" role="tabpanel" aria-labelledby="tab-back" hidden>
+      <h2>Bring the games</h2>
+      <p>One or all of them, in any order. Paste here or drop a .pgn file.</p>
+      <textarea id="paste" rows="7" spellcheck="false" aria-label="Chess games" placeholder="1. Nh3 a5 2. f4 …"></textarea>
+      <div class="row">
+        <label class="button main">Open a .pgn<input type="file" id="open" accept=".pgn,.txt"></label>
+        <button id="again">Start over</button>
+      </div>
+      <form id="unlock" class="row" hidden>
+        <label>Password <input type="password" id="key" autocomplete="off"></label>
+        <button class="main">Unlock</button>
+      </form>
+      <div class="row"><button id="take" class="main" hidden>Save what came back</button></div>
+    </div>
+    <p id="say" role="status"></p>
+  </section>
+  <section class="photo">
+    <div id="frame"><canvas id="canvas" width="64" height="64"></canvas><div id="tiles"></div></div>
+    <p id="under">&nbsp;</p>
+  </section>
+  <section class="game">
+    <div id="board" role="img" aria-label="Chess board"></div>
+    <p id="moves">&nbsp;</p>
+  </section>
+</main>
+<script type="module" src="src/app.js"></script>
+</html>
