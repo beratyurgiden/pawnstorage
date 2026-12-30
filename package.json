@@ -1,0 +1,14 @@
+{
+  "name": "pawnshop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hides a picture or a small file in the moves of legal chess games, and gets it back.",
+  "author": "Berat Yurgiden",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test"
+  }
+}
