@@ -2,6 +2,8 @@
 import { BoardView } from './boardview.js'
 import { KINDS, Shelf, cut, fromGame, toGame } from './parcel.js'
 import { TILE, drawPicture, packPicture, sizeFor } from './picture.js'
+import { best, playCatch } from './catch.js'
+import { piece } from './pieces.js'
 import { fromPgn, toPgn } from './pgn.js'
 import { lock, openFile, packFile, unlock } from './file.js'
 
@@ -272,8 +274,8 @@ const copy = async (text, what) => {
   try { await navigator.clipboard.writeText(text); say(`${what} copied.`) } catch { say('The browser did not allow copying. Save as .pgn works.') }
 }
 $('copy-one').onclick = () => copy(toPgn(hidden.games[hidden.at], hidden.at + 1), `Game ${hidden.at + 1}`)
-// On a phone the photo is further down the page.
-const lookAtIt = () => { if (innerWidth <= 620) $('frame').scrollIntoView({ behavior: 'smooth', block: 'center' }) }
+// On a phone Piyo, the photo and the board are at the top of the page.
+const lookAtIt = () => { if (innerWidth <= 720) scrollTo({ top: 0, behavior: 'smooth' }) }
 $('now').onclick = () => { const text = allGames(); go('back'); bring(text); lookAtIt() }
 $('save').onclick = () => save(new Blob([allGames()]), 'games.pgn')
 
@@ -281,10 +283,12 @@ $('paste').onpaste = e => {
   e.preventDefault()
   const text = e.clipboardData.getData('text')
   $('paste').value = text
+  $('paste').blur()
   bring(text)
+  lookAtIt()
 }
 $('paste').onchange = () => { if ($('paste').value.trim()) bring($('paste').value) }
-$('open').onchange = async e => { if (e.target.files[0]) bring(await e.target.files[0].text()); e.target.value = '' }
+$('open').onchange = async e => { const file = e.target.files[0]; if (file) { bring(await file.text()); lookAtIt() } e.target.value = '' }
 $('again').onclick = empty
 $('take').onclick = () => save(result.blob, result.name)
 $('unlock').onsubmit = async e => {
@@ -307,12 +311,58 @@ addEventListener('drop', async e => {
   else bring(await file.text())
 })
 
-// He does not mind being poked.
+// Poke him and he moves. Poke him a lot and he wants to play.
+const MOVES = [
+  [[{ transform: 'scale(1.18, .8)' }, { transform: 'scale(.86, 1.16)' }, { transform: 'scale(1.08, .93)' }, { transform: 'none' }], 480],
+  [[{ transform: 'none' }, { transform: 'scale(1.12, .84)', offset: 0.2 }, { transform: 'translateY(-34px) rotate(180deg)', offset: 0.55 }, { transform: 'rotate(360deg)' }], 620],
+  [[{ transform: 'rotate(-13deg)' }, { transform: 'rotate(12deg)' }, { transform: 'rotate(-8deg)' }, { transform: 'rotate(5deg)' }, { transform: 'none' }], 460],
+  [[{ transform: 'scale(1.2, .72)' }, { transform: 'translateY(-46px) scale(.9, 1.12)', offset: 0.45 }, { transform: 'scale(1.16, .82)', offset: 0.8 }, { transform: 'none' }], 560],
+  [[{ transform: 'none' }, { transform: 'translateX(26px) rotate(9deg)' }, { transform: 'translateX(-14px) rotate(-7deg)' }, { transform: 'none' }], 480]
+]
+const POKES = [ // how he takes it, from the first poke to the last
+  ['happy', 'Hihi!'], ['happy', 'That tickles.'], ['happy', 'Again!'], ['idle', 'Okay, that is enough.'], ['idle', 'I am digesting here.'],
+  ['bored', 'Stop poking me.'], ['bored', 'I have eight arms, you know.'], ['sad', 'I will tell the king!'], ['hungry', 'Last warning…']
+]
+const calm = matchMedia('(prefers-reduced-motion: reduce)')
+let pokes = 0, calmDown, before, playing = false
+const busy = () => mood === 'chew' || mood === 'hungry'
+
+function pop () {
+  for (let i = 0; i < 3; i++) {
+    const bit = document.createElement('i'), way = (Math.random() - 0.5) * 190
+    bit.className = 'pop'
+    bit.innerHTML = piece('pnbrqPNBRQ'[Math.floor(Math.random() * 10)])
+    $('stage').append(bit)
+    bit.animate([
+      { transform: 'translate(0, 0) scale(.3)' },
+      { transform: `translate(${way * 0.6}px, ${-70 - Math.random() * 50}px) rotate(${way}deg)`, opacity: 1, offset: 0.45 },
+      { transform: `translate(${way}px, 60px) rotate(${way * 3}deg)`, opacity: 0 }
+    ], { duration: 850, easing: 'ease-out' }).finished.catch(() => {}).then(() => bit.remove())
+  }
+}
+function settle () { // back to what he was saying, unless something new happened meanwhile
+  clearTimeout(calmDown)
+  pokes = 0
+  if (before && $('say').textContent === before.mine) say(before.text, before.mood)
+  before = null
+}
 $('piyo').onclick = () => {
-  if (mood === 'chew' || mood === 'hungry') return
-  const was = mood
-  feel('happy')
-  setTimeout(() => { if (mood === 'happy') feel(was) }, 1200)
+  if (playing) return
+  if (!calm.matches) { $('piyo').animate(...MOVES[pokes % MOVES.length]); pop() }
+  navigator.vibrate?.(12)
+  if (!before && busy()) return
+  if (before && $('say').textContent !== before.mine) { before = null; pokes = 0 }
+  before ??= { text: $('say').textContent, mood }
+  if (pokes >= (best() ? 4 : POKES.length)) return play()
+  const [face, words] = POKES[pokes++]
+  say(before.mine = words, face)
+  clearTimeout(calmDown)
+  calmDown = setTimeout(settle, 2600)
+}
+function play () {
+  playing = true
+  settle()
+  playCatch($('game'), () => { playing = false })
 }
 
 feel('idle')

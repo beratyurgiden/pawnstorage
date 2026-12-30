@@ -39,7 +39,7 @@ So the bytes become one very large number. Divide it by the number of legal move
 
 ## Inside
 
-`board.js` knows the rules, checked against the [known counts of positions](https://www.chessprogramming.org/Perft_Results). `pgn.js` reads and writes moves the way people do, `game.js` turns bytes into a game, `parcel.js` cuts things into games and mends them, `picture.js` and `file.js` prepare what goes in, and `app.js` is the page.
+`board.js` knows the rules, checked against the [known counts of positions](https://www.chessprogramming.org/Perft_Results). `pgn.js` reads and writes moves the way people do, `game.js` turns bytes into a game, `parcel.js` cuts things into games and mends them, `picture.js` and `file.js` prepare what goes in, `app.js` is the page, and `catch.js` is what happens when you poke Piyo too often.
 
 The lettering is Grandstander and Figtree (licences in `fonts/`).
 
