@@ -57,10 +57,6 @@ So the bytes become one very large number. Divide it by the number of legal move
 - It is made for the analysis board, one paste at a time. It does not log in, play or upload anything by itself. Please don't play these moves against people: they came for a game.
 - A picture gets smaller and loses colours. For the exact file, hide it as a file: a `.zip` stays as it is.
 
-## Others were here first
-
-James Stanley hid short messages in chess games [in 2018](https://incoherency.co.uk/blog/stories/chess-steg.html), with the same idea of dividing by the number of legal moves. WintrCat stored whole files in them ([code](https://github.com/wintrcat/chessencryption), [video](https://youtu.be/TUtafoC4-7k)). What is different here: one game is one visible part of the picture, games can come in any order, and lost ones can be made up for. The code is written from scratch.
-
 ## Inside
 
 `board.js` knows the rules, checked against the [known counts of positions](https://www.chessprogramming.org/Perft_Results). `pgn.js` reads and writes moves the way people do, `game.js` turns bytes into a game, `parcel.js` cuts things into games and mends them, `picture.js` and `file.js` prepare what goes in, and `app.js` is the page.
