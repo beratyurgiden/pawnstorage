@@ -82,12 +82,18 @@ const open = path => fromPgn(readFileSync(new URL(path, import.meta.url), 'utf8'
 
 test('a game that went into chess.com and was copied out again', () => {
   const [back] = open('from-chess-com.pgn')
-  assert.deepEqual(back, open('../examples/nod.pgn')[1])
+  assert.deepEqual(back, open('old-games.pgn')[1])
   assert.equal(fromGame(back).index, 1)
 })
 
 test('the example still opens: old games must not stop working', () => {
-  const shelf = collect(open('../examples/nod.pgn'))
+  const shelf = collect(open('old-games.pgn'))
+  assert.deepEqual(shelf.lost(), [])
+  assert.equal(drawPicture(shelf.pieces, shelf.count).size, 64)
+})
+
+test('the photo from the film is in the examples', () => {
+  const shelf = collect(open('../examples/photo.pgn'))
   assert.deepEqual(shelf.lost(), [])
   assert.equal(drawPicture(shelf.pieces, shelf.count).size, 64)
 })

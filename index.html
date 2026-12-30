@@ -2,55 +2,62 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pawnshop: my photo is 38 chess games</title>
-<meta name="description" content="Hides a picture or a small file in the moves of legal chess games, and gets it back.">
-<link rel="icon" href="pictures/pawn.svg">
+<title>Pawnstorage: hide a photo in chess games</title>
+<meta name="description" content="Give Piyo a photo and he turns it into real, legal chess games. Bring the games and the photo comes back. Free, and nothing leaves your browser.">
+<meta property="og:title" content="Google said my storage is full, so I used chess">
+<meta property="og:description" content="Hide a photo in real chess games. Free, in your browser.">
+<meta property="og:image" content="https://beratyurgiden.github.io/pawnstorage/pictures/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="pictures/icon.png">
 <link rel="stylesheet" href="style.css">
 <header>
-  <img src="pictures/pawn.svg" alt="" width="52" height="52">
-  <h1>Pawnshop <small>by Berat Yurgiden</small></h1>
+  <h1>Pawnstorage</h1>
   <nav role="tablist">
-    <button role="tab" id="tab-hide" aria-controls="hide" aria-selected="true">Hide</button>
-    <button role="tab" id="tab-back" aria-controls="back" aria-selected="false">Get back</button>
+    <button role="tab" id="tab-hide" aria-controls="hide" aria-selected="true">Hide a photo</button>
+    <button role="tab" id="tab-back" aria-controls="back" aria-selected="false">I have games</button>
   </nav>
 </header>
 <main>
   <section class="side">
+    <div id="stage"><button id="piyo" aria-label="Poke Piyo"></button><p id="say" role="status"></p><canvas id="bite" width="64" height="64" hidden></canvas></div>
     <div id="hide" role="tabpanel" aria-labelledby="tab-hide">
-      <h2>Hand over a picture</h2>
-      <p>It leaves as chess games. Any other small file works too.</p>
-      <div class="row">
-        <label class="button main">Choose a file<input type="file" id="pick"></label>
-        <button id="sample">Use Nod</button>
-      </div>
-      <div class="row fields">
-        <label>Dots <select id="size"><option value="32">32 × 32</option><option value="64" selected>64 × 64</option><option value="96">96 × 96</option><option value="128">128 × 128</option></select></label>
-        <label>Password <input type="password" id="password" placeholder="none" autocomplete="off"></label>
-      </div>
-      <div id="done" hidden>
-        <div class="row">
-          <button id="copy-one" class="main">Copy this game</button>
-          <button id="copy-all">Copy all</button>
-          <button id="save">Save as .pgn</button>
-        </div>
-        <p>Paste a game into <a href="https://www.chess.com/analysis" target="_blank" rel="noopener">chess.com's analysis board</a> and it opens like any other.</p>
-      </div>
+      <ol>
+        <li>
+          <h2>Give Piyo a photo</h2>
+          <div class="row"><label class="button main">Choose a photo<input type="file" id="pick"></label></div>
+          <details><summary>More options</summary>
+            <div class="row fields">
+              <label>Size <select id="size"><option value="32">32 × 32 dots, 11 games</option><option value="64" selected>64 × 64 dots, 38 games</option><option value="96">96 × 96 dots, 83 games</option><option value="128">128 × 128 dots, 146 games</option></select></label>
+              <label>Password <input type="password" id="password" placeholder="none" autocomplete="off"></label>
+            </div>
+            <p>Any other file up to 64 KB works too.</p>
+          </details>
+        </li>
+        <li class="wait" id="two">
+          <h2>Keep the games</h2>
+          <div class="row"><button id="save" class="main">Save all games</button><button id="copy-one">Copy this game</button></div>
+          <p>They are real. Paste one into <a href="https://www.chess.com/analysis" target="_blank" rel="noopener">chess.com's analysis board</a> and see.</p>
+        </li>
+        <li class="wait" id="three">
+          <h2>Get your photo back</h2>
+          <div class="row"><button id="now" class="main">Turn them back</button></div>
+        </li>
+      </ol>
     </div>
     <div id="back" role="tabpanel" aria-labelledby="tab-back" hidden>
-      <h2>Bring the games</h2>
-      <p>One or all of them, in any order. Paste here or drop a .pgn file.</p>
-      <textarea id="paste" rows="7" spellcheck="false" aria-label="Chess games" placeholder="1. Nh3 a5 2. f4 …"></textarea>
+      <h2>Give Piyo your games</h2>
+      <p>Open the file you saved, or paste one game or all of them. The order does not matter.</p>
       <div class="row">
-        <label class="button main">Open a .pgn<input type="file" id="open" accept=".pgn,.txt"></label>
+        <label class="button main">Open the file<input type="file" id="open" accept=".pgn,.txt"></label>
         <button id="again">Start over</button>
       </div>
+      <textarea id="paste" rows="5" spellcheck="false" aria-label="Chess games" placeholder="or paste here: 1. Nh3 a5 2. f4 …"></textarea>
       <form id="unlock" class="row" hidden>
         <label>Password <input type="password" id="key" autocomplete="off"></label>
         <button class="main">Unlock</button>
       </form>
-      <div class="row"><button id="take" class="main" hidden>Save what came back</button></div>
+      <div class="row"><button id="take" class="main" hidden>Save the photo</button></div>
     </div>
-    <p id="say" role="status"></p>
   </section>
   <section class="photo">
     <div id="frame"><canvas id="canvas" width="64" height="64"></canvas><div id="tiles"></div></div>
@@ -61,5 +68,6 @@
     <p id="moves">&nbsp;</p>
   </section>
 </main>
+<footer>Nothing you give Piyo leaves your browser. Made by Berat Yurgiden. <a href="https://github.com/beratyurgiden/pawnstorage">See how it works</a>. Not connected to Chess.com.</footer>
 <script type="module" src="src/app.js"></script>
 </html>

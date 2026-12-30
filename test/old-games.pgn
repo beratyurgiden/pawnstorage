@@ -1,4 +1,4 @@
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "1"]
@@ -17,7 +17,7 @@ Nh2 42. Qg3 Nf1+ 43. Kc1 Nxa6 44. Kd1 Bc5 45. Ke1 Nb8 46. Rxb7+ Kd8 47. Rh2 Bf5
 Qxe6+ Kd8 55. Nxh3 Rf5 56. Re2 Nd5 57. Bc1 Bc7 58. Re5 Ne7 59. Qg8+ Nxg8 60.
 Kd1 Rf1+ 61. Re1 Rf5 62. d5 Re5 63. Rf4 Ke8 64. Ba3 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "2"]
@@ -36,7 +36,7 @@ Ba6 Bd6 49. Rc5 Be5 50. Re1 Bd6 51. b6 Kf7 52. Nc1 Kg7 53. h4 Re8 54. Bc8 Ng5
 55. Kf1 Rxe7 56. Bd7 Rf7 57. Kg2 Re7 58. Re6 Kh7 59. Rce5 Nf3 60. b7 Rf8 61.
 Kf1 Rd8 62. d3 Rdxd7 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "3"]
@@ -55,7 +55,7 @@ Nxb6 Nf2 48. Be4 Nxe4 49. Nd5 Rxa5 50. Qd6 Nf2 51. g3 Rd2+ 52. Kxd2 Ra7 53.
 Qe5+ fxe5 54. Rh1 Ba3 55. gxh4 Ng4 56. Ke2 Rd7 57. Nf6+ Kh6 58. Ng8+ Kg7 59.
 Kf3 Rd1 60. Kg2 Nf6 61. Nxf6 Rd2+ 62. Kg3 g5 63. Nh3 Rd1 64. a5 Kh8 65. Nh7 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "4"]
@@ -74,7 +74,7 @@ f4 Nb7 42. Ke1 Ra6 43. f5 Kd7 44. c4 Ng8 45. Ng1 Qf8 46. Bg5 Rfc6 47. Be3 Bxb4+
 Raa6 55. Bb1 Nd8 56. f6 Rab6 57. Ke2 Ke6 58. Kd1 Ne7 59. Ke2 Rdc6 60. e5 Ba5
 61. Bc2 Qg8 62. Kd1 Rb8 63. Re4 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "5"]
@@ -93,7 +93,7 @@ Nc5 49. Rhh2 Ne6 50. Rhg2 Rg7 51. Bd2 h4 52. Nxg5 Nd8 53. Re3 Nc6 54. Ke2 Rh7
 55. Ke1 c3 56. Qxe5 Nh6 57. Rgg3 Ka7 58. Ref3 Rb7 59. Nxf7 Ne7 60. Bg2 Nexf5
 61. Na1 Ka8 62. Bf4 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "6"]
@@ -112,7 +112,7 @@ Rc1 Rg6 49. Rd1 Ne3 50. Rc1 Nf5 51. Rd1 b4 52. gxf5 Kg8 53. Rdf1 exf5 54. Rg2
 Nc6 55. h5 Na7 56. Bxa7 b5 57. Rff2 Rc2+ 58. Ke1 Kh7 59. Nb1 Bc8 60. Rg3 Re2+
 61. Rxe2 Rf6 62. Bb8 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "7"]
@@ -132,7 +132,7 @@ Rb7 54. Ne5 Rbe7 55. Na1 Ref7 56. Nb3 Rf8 57. Nd7 Kxd7 58. Rh1 Rfh8 59. Rf7+
 Rxf7 60. Rxh6 Rb8 61. Rh1 Ke8 62. Bd2 Rc8 63. Rc1 Rf8 64. Rh1 Ra8 65. Rh8 Rxh8
 66. Nc1 Rh1 67. Kf3 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "8"]
@@ -151,7 +151,7 @@ Kf1 bxa4 49. cxd6+ Kxd6 50. g4 Bxe4 51. dxe5+ Kc6 52. Nf2 Bf3 53. bxa5 h4 54.
 Nd3 Be4 55. Bd2 Rh8 56. Nc1 Bf3 57. Kg1 Bg2 58. e6 Rf8 59. Nd3 Nb4 60. Ne1 Bf3
 61. Kf1 Nc2 62. Bf4 Bh1 63. Ke2 Rf7 64. Rd5 Bxd5 65. Kd2 dxe6 66. Ke2 Kb5 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "9"]
@@ -170,7 +170,7 @@ Nc8 Ne7 48. c4 Rxb4 49. Rd2 Rf3 50. Rxf4 Rd3 51. Nd6+ Kd7 52. Be4 Ng8 53. Nhf5
 Rxd2 54. Bh1 Ra2 55. Nf7 Rxc4 56. Rxg4 Rg2 57. Rg3 Ne7 58. Bxg2 Kc8 59. Ra3
 Rc1+ 60. Kf2 Rc2+ 61. Kg1 Kc7 62. Bf3 Nc8 63. Ne3 Rc3 64. Ra2 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "10"]
@@ -189,7 +189,7 @@ exd4 Rd7 48. Rc4 Be4 49. Kf2 Bb2 50. Ke3 Rc7 51. Rg8+ Kf6 52. Ra8 Ke6 53. Bd3
 Kf7 54. d5 Bxf3 55. Re1 Ke7 56. Bg6 Kd7 57. d4 Bc3 58. Rc1 Bb4 59. Bd3 bxa5 60.
 Rxc5 Be4 61. Rh8 Bc3 62. Kf2 Bg6 63. d6 Ba1 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "11"]
@@ -208,7 +208,7 @@ Na3 c5 48. Rec1 Qd5 49. Qe5+ Kf7 50. Rh1 Nd7 51. Ra2 Bf4 52. Qh8 Nb8 53. Rha1
 Bd6 54. Nc4 Qe6 55. Na3 f4 56. b4 d3 57. Nc4 Qh6 58. Nd2 Nc6 59. Rc1 cxb4 60.
 Rb1 Be7 61. Nc4 Bxh4 62. Rh1 Bf6+ 63. Ne5+ Bxe5+ 64. Kb3 Ba1 65. Raxa1 Bc4+ *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "12"]
@@ -227,7 +227,7 @@ f5 Rh4 42. e6 Qf6 43. g6 fxe6 44. Qb1 Qg5 45. Bb3 Qf4 46. Bd5 Nc4 47. Bc1 Kh8
 Qf2 55. Bg5 Qg3 56. Qb2 c1=R 57. Qb7 Rf1 58. Bxh4 Bxg4 59. f7 Na3 60. Bf6+ exf6
 61. Qb3 Nb2 62. Bb7 Qe5+ 63. dxe5 Be7 64. Qxa3 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "13"]
@@ -246,7 +246,7 @@ Nh5 42. Rf5 g5 43. Re5+ Bxe5 44. Nf4 Ra8 45. Nh3 Nf2 46. Re1 Rf8 47. Nc3 b1=N
 Bf4+ 55. Re3 Nc2 56. Nc5 Ng4+ 57. Kc1 Re2 58. c4 bxc5 59. dxc5 Rb6 60. Nh3 Rc6
 61. b5 Bh2 62. Kd1 Nd4 63. Rf3 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "14"]
@@ -265,7 +265,7 @@ f4 42. Qb1 Rd7 43. Ke1 fxe3 44. Rc2 Rf7 45. Kf1 Bh8 46. Kg2 Kc7 47. Qb2 Rxf3
 Bg7 55. Rxc3 Rf8+ 56. Ke1 a6 57. Rc5 Kb6 58. Rd1 Rf7 59. Ra5 Bg2 60. Rc1 Rf4
 61. Qc2 Rf6 62. Qd1 b3 63. Rcc5 Rf2 64. Rab5+ *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "15"]
@@ -284,7 +284,7 @@ Ra6 42. Bb3 Nxd1 43. Nc1 Nb2 44. Ne2 Rxa4 45. Bc2 Nd3 46. Kg2 Ra5 47. Ng3 Ra6
 Kg1 Ra6 55. Ra1 Rxa1 56. Nd1 Rc1 57. Kf1 Nxf3 58. Kf2 Nd4 59. Kg2 Nb3 60. Nhf2
 d5 61. exd5 Bh3+ 62. Kh2 Nd4 63. Bb3 Kg8 64. Ba4 Rc6 65. Nxh3 Kf8 66. Ng5 Nf5 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "16"]
@@ -304,7 +304,7 @@ Na2 Ke7 48. d5 Rh7 49. Nb4 Rh3 50. Re3 Nd1 51. Bd4 Bxb4 52. Bc3 Ba5 53. Bd2 g2
 Rxg4 Rh3 61. Ba3 Ne7 62. g8=R Nxg8 63. Rxg2 Rh6 64. Kf3 Be1 65. a5 Re6 66. axb6
 Re7 67. Bc1 Kxd6 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "17"]
@@ -323,7 +323,7 @@ Ke6 47. Qg3 Bb4 48. Qg8 Ba5 49. Rb3 Bc3 50. Qe8+ Kf5 51. Qd7+ Kg6 52. Kc2 Nd6
 53. Rh2 Ne4 54. Qe7 Nf6 55. Qe8+ Nxe8 56. Nf4+ Kg5 57. a5 bxa5 58. Rh6 Nf6 59.
 Ne2 Nh7 60. Rb7 Bb2 61. Rbxh7 Bc4 62. Nf4 Bf1 63. Kb3 Kf5 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "18"]
@@ -342,7 +342,7 @@ a5 49. Be3 Ng6 50. Rh2 Nh4 51. Bg2 fxg4 52. Be4 a4 53. Bc5 Nf3 54. hxg4 Nxh2
 55. Be7 b4 56. Bf5 hxg4 57. Rc1 Ra8 58. axb4 Ba6 59. Bf8 Bb7 60. Ka1 Kd8 61.
 dxc4 Rb8 62. Bc8 Bxc6 63. Ba6 Rb5 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "19"]
@@ -362,7 +362,7 @@ Rc4 48. Rgg1 Kh7 49. Nxe5 Kg7 50. Nxc4 Kg8 51. Bh6 Kh8 52. Bc1 Re6 53. f3 Ba3+
 Ka4 Ke8 61. Reg1 Kf8 62. Rd1 Ke8 63. Kb4 Kf8 64. Rd6 Ke8 65. Ka3 Kf8 66. Bd2
 Kf7 67. Kb2 Ke8 68. Ka1 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "20"]
@@ -381,7 +381,7 @@ Qxh3+ 49. Kxh3 Rf7 50. Kg3 Rd7 51. Rc1 Nh6 52. Re1 Bb2 53. Rh1 d4 54. Nc3 Bb7
 55. Rh5 Ke7 56. Nd1 Kf8 57. Rh1 Ng4 58. Kf4 Bc3 59. c5 Rdd8 60. cxb6 Rd7 61.
 Rh5 a5 62. Nxc3 Rc7 63. Rc5 exd3 64. Nd5 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "21"]
@@ -400,7 +400,7 @@ Qxe6+ 35. Kd2 Qg4 36. cxb5+ Qc4 37. d4+ Kd5 38. Qb1 Na6 39. Bd3 Rxb3 40. b6 Kd6
 Rh2 Bc8 54. Rgh1 Ng1 55. g6 Bg4 56. Kc1 Be2 57. a5 Ra7 58. bxa7 Bb5 59. Bd1 Kd7
 60. a8=B Kc8 61. Rh4 Bxh4 62. Bg4+ Ne6 63. Kb1 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "22"]
@@ -419,7 +419,7 @@ Rh3 Qe8 49. Nc2 Qe5 50. Rh2 Rc7 51. Nd3 Qe4 52. Ncb4+ Kb7 53. Nc2 Rgg7 54. Ne5
 Qf3 55. Nc6 Kb6 56. Kd1 Qd5+ 57. N6d4 Bf5 58. Kd2 Qxd4+ 59. Nxd4 Rcf7 60. Nxf5
 Rf8 61. Rg2 Ng1 62. Ke1 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "23"]
@@ -438,7 +438,7 @@ Rb1 g5 42. Nd2 a5 43. Be8 Rxe8 44. Rff1 a4 45. Rfd1 Bh3 46. Rf1 Bc8 47. Nc4 Ra5
 Kg2 d4 55. Rc3 g4 56. Bh4+ Ke6 57. Re3+ dxe3 58. Bxf2 Rg8 59. Bg3 Rc8 60. Rd1
 Rca8 61. Rg1 Rd8 62. Rf1 Re8 63. Rf4 Rea8 64. Kf1 Kd5 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "24"]
@@ -457,7 +457,7 @@ Kh6 48. Bxf5 Rg7 49. Bh7 Nxa5 50. Rxh3 Rgc7 51. Rd3 cxd3 52. Ne2 Nb7 53. Bd2
 Nd8 54. cxd3 R5c6 55. Nd4 Rb6 56. Be1 Rxa6 57. Bd2 Rc4 58. f7 Rd6 59. Be4 Rc5
 60. Nc6 dxe4 61. Ng3 Qe2 62. Nxe4 Qg4+ 63. Kxg4+ Kh7 64. Na7 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "25"]
@@ -476,7 +476,7 @@ Nxc6 48. h3 Rh8 49. Qg2 Qxf4 50. Qf1 Kf8 51. Rbb1 Ne5 52. Qg1 Qxc1 53. Qxg4
 Qd1+ 54. Ke3 Be4 55. Rb8+ Kf7 56. Qg3 Bh1 57. Qh2 Qb3 58. Rb7+ Kg8 59. Ra7 Qd1
 60. Rxa5 Qxa4 61. Rxa4 Be4 62. Ke2 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "26"]
@@ -495,7 +495,7 @@ Nh5 48. Bd6 Nf6 49. f4 Rc3 50. Bc5 Ng8 51. Be7 Nxe7 52. Rc2 Bf6 53. Re2 Nd7 54.
 gxf6 exd3 55. Rge1 Rc1 56. Rf2 Rb1 57. Rff1 Ne5 58. b8=B Rxe1 59. fxe5 Rd1 60.
 Rf2 h5 61. Bc7 Rd2 62. Bd6 g5 63. Nc6 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "27"]
@@ -515,7 +515,7 @@ Rb4 54. Ra6+ Kc7 55. Bb6+ Kb8 56. Bf2 Rb7 57. Rxa4 Rb3 58. Rh4 Re3 59. Bxe3 Kc8
 60. Bc1 Kb8 61. Rb4+ Ka7 62. Rf4 f6 63. Bg2 Kb7 64. Rb4+ Ka7 65. Rf4 Ka6 66.
 Ng1 f5 67. Bc6 Nf7 68. Be3 Nd8 69. Ba8 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "28"]
@@ -534,7 +534,7 @@ Kc6 Rf8 48. Rh3 Rh8 49. Rhe3 Rxh6+ 50. Kb7 Bf3+ 51. Re4 Re6 52. c4 Bh1 53. b3
 Rg6 54. Rg1 Bg2 55. Ng3 Bf3 56. Rf1 Rxg3 57. Rg1 Bh5 58. Rge1 Rh3 59. R1e3 Rxe3
 60. Rg4 Re4 61. Kc7 Nh6 62. Rg6 Ra8 63. Kd7 Rxh4 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "29"]
@@ -553,7 +553,7 @@ b4 Ba8 42. Kf2 c5 43. Rg3 c4 44. Rf1 Na7 45. Rf3 Ke8 46. Ra1 Bb7 47. Rb1 Ba8
 Rg4 55. Ra3 Rg1 56. Ne3 Ra7 57. Nf5 Rd1 58. Rc3 Rc1 59. Nd6+ Kxb8 60. Nxf7 Ra6
 61. dxc4 Ra1 62. bxa5 Ra7 63. c5 Rb1 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "30"]
@@ -572,7 +572,7 @@ Qf6 Rxa3 48. Qc3 Ra6 49. Qf6 g5 50. Rxb6 Ra8 51. f4 Ra4 52. Qa1 Kf3 53. Rf6
 gxf4 54. Qa2 Nb7 55. Bg4+ Ke4 56. Be6 Nd6 57. Bf5+ Nxf5 58. Kc1 Na6 59. Qb2 Ne7
 60. Qb4 Rd8 61. Rh6 Re8 62. Kb1 Rd8 63. Bc3 Nc7 64. Kc1 Na6 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "31"]
@@ -591,7 +591,7 @@ Rgh1 Qe4 48. Bh8 Re8 49. Bf6 Qc4 50. Kg1 Qa4 51. Nb6 Qb3 52. Kf2 d4 53. Nc4
 Re2+ 54. Kg1 Kg6 55. Kf1 Qb7 56. Nb2 Re4 57. Rc2 Qd5 58. Be7 Qf7 59. Na4 Qh7
 60. Ra2 Re3 61. Rd2 Nd7 62. Nc5 Qxe7 63. Ne6 d3 64. Re2 Qf7 65. Rh3 dxe2+ *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "32"]
@@ -610,7 +610,7 @@ Rh6 48. fxg7 Bc2 49. Re4 d3 50. Nxc2 Nb6 51. axb6 Rd4 52. Rf4+ Kg8 53. Ng3 a5
 54. Nb4 Rc4 55. Rf1 Rg6 56. Nf5 Rgg4 57. Nd6 axb4 58. Nb5 Kh7 59. Kb1 b3 60.
 Rf2 h4 61. Re2 Rg5 62. Re6 Rxc1+ 63. Kb2 Rcc5 64. Ra8 Rg2 65. Ra7 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "33"]
@@ -629,7 +629,7 @@ Qxf4 42. hxg5 Qxc4 43. Rxg3 Qb4 44. Rc3 a4 45. Re3 Qc4 46. Re7 Qc1 47. Kg3 Qd2
 Bf2 Nc5 55. Bd7 Qd2 56. Kg3 Nxd7 57. Kh4 Qe1 58. Kh3 Qe5 59. Na3 Qf6 60. Bg1
 Qf7 61. Rd1 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "34"]
@@ -648,7 +648,7 @@ Bf6 49. Bf7 Rd6 50. Nf2 Rd8 51. Ne4 Bxd4 52. Rb2 Bxc5 53. Qb4 Rb8 54. Qd4 Rg8
 55. Ned2 Rc8 56. Rc2 Rh8 57. Qa4 Bd6 58. Na3 c5 59. Bxh5 c4 60. Nb5 Rg8 61. Ba3
 Rc8 62. Nxd6 Rg8 63. Bg4 Rb8 64. Rxc4 Rb4 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "35"]
@@ -667,7 +667,7 @@ Kc2 Bc4 49. Kd1 Nd4 50. Bg8 Bd3 51. Ra3 Qe6 52. Rf2 Be2+ 53. Kc1 gxf3 54. Rb3
 Ra7 55. Rxe2 Qxg8 56. Ng3 Nxe2+ 57. Kb2 Rf7 58. c7 Bxe3 59. Nxf3 Bf2 60. Nd4
 Ke8 61. Ndf5 Rxf5 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "36"]
@@ -687,7 +687,7 @@ Rb5 Bg3+ 54. Kh1 Ke8 55. Rg6 Be5 56. Rg4 Bf6 57. Rb6 Bh8 58. Rb4 Ne4 59. Rg6
 Bg7 60. Kg2 Bd4 61. Rg7 Nxc5 62. Ra7 Bg1 63. Ra3 Ne6 64. Rba4 Kd8 65. Nc1 Ng7
 66. Nb3 Ke8 67. Rb4 Bd4 68. Ra2 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "37"]
@@ -706,7 +706,7 @@ exf5 Bg3 48. Qc6+ Kd8 49. Rg2 Rc8 50. Qb6+ Rc7 51. Rc2 Bh4 52. Rd1 Nxf5 53. Rd3
 Rg7 54. Qb8+ Kd7 55. Ne2 Rf7 56. Rb3 axb3 57. Kb2 bxc2 58. Qb6 Be1 59. Qc6+
 Kxc6 60. Nf4 Nh6 61. hxg6 Bf2 62. a3 Rcd7 63. Kb3 *
 
-[Event "Pawnshop"]
+[Event "Pawnstorage"]
 [Site "?"]
 [Date "????.??.??"]
 [Round "38"]

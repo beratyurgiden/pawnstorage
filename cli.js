@@ -8,10 +8,10 @@ import { fromPgn, toPgn } from './src/pgn.js'
 import { lock, openFile, packFile, unlock } from './src/file.js'
 
 const [what, from, to] = process.argv.slice(2)
-const password = process.env.PAWNSHOP_PASSWORD
+const password = process.env.PAWNSTORAGE_PASSWORD
 const stop = text => { console.error(text); process.exit(1) }
 if (!['hide', 'back'].includes(what) || !from) {
-  stop('node cli.js hide secret.txt games.pgn\nnode cli.js back games.pgn [new-name]\n\nSet PAWNSHOP_PASSWORD to lock or unlock.')
+  stop('node cli.js hide secret.txt games.pgn\nnode cli.js back games.pgn [new-name]\n\nSet PAWNSTORAGE_PASSWORD to lock or unlock.')
 }
 
 if (what === 'hide') {
@@ -33,7 +33,7 @@ if (what === 'hide') {
   if (shelf.lost().length) stop(`${shelf.lost().length} of ${shelf.count} games are missing`)
   let { kind } = shelf, bytes = shelf.bytes()
   if (kind === KINDS.locked) {
-    if (!password) stop('This is locked. Set PAWNSHOP_PASSWORD.')
+    if (!password) stop('This is locked. Set PAWNSTORAGE_PASSWORD.')
     try { ({ kind, bytes } = await unlock(bytes, password)) } catch { stop('Wrong password') }
   }
   if (kind === KINDS.picture) stop('This is a picture. Open it in the web page.')

@@ -42,7 +42,7 @@ export function read (board, san, moves = board.moves()) {
 }
 
 export function toPgn (sans, round) {
-  const head = [['Event', 'Pawnshop'], ['Site', '?'], ['Date', '????.??.??'], ['Round', round], ['White', '?'], ['Black', '?'], ['Result', '*']]
+  const head = [['Event', 'Pawnstorage'], ['Site', '?'], ['Date', '????.??.??'], ['Round', round], ['White', '?'], ['Black', '?'], ['Result', '*']]
   const words = sans.map((s, i) => i % 2 ? s : `${i / 2 + 1}. ${s}`).concat('*').join(' ').split(' ')
   const rows = ['']
   for (const w of words) {

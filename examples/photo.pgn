@@ -1,0 +1,726 @@
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "1"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. Na3 f6 2. d3 g6 3. e3 e6 4. Bd2 g5 5. Rc1 Bc5 6. e4 Bxa3 7. Qf3 Bxb2 8. Bxg5
+Kf8 9. e5 Ke7 10. a3 Nh6 11. Qf4 d5 12. c4 Bxa3 13. Qxf6+ Ke8 14. Qe7+ Bxe7 15.
+h3 Nd7 16. Rc3 b5 17. h4 Nf5 18. Nh3 Bf6 19. Be2 Ne7 20. Rf1 Ng8 21. Ng1 Bb7
+22. Bf4 h5 23. exf6 c6 24. f7+ Kf8 25. Bd1 Qc7 26. Rb3 bxc4 27. Ke2 Nb8 28. Be3
+Qd6 29. Bf4 Ba6 30. Bd2 c5 31. Ke3 Bb5 32. dxc4 Rh6 33. fxg8=Q+ Ke7 34. Bb4 Qh2
+35. Qc8 cxb4 36. Bg4 Kd6 37. Bf5 Nd7 38. Rd1 Ke7 39. Bh7 Qh1 40. Qb8 Nxb8 41.
+f3 Na6 42. Kf4 Rd8 43. Bb1 Ke8 44. Bc2 Qxh4+ 45. Ke5 Kf8 46. Re1 Nb8 47. Be4
+Rf6 48. g3 Rxf3 49. Bxd5 Rxg3 50. Ne2 Rg5+ 51. Kf6 Bxc4 52. Nf4 Na6 53. Nd3
+Rg4+ 54. Kxe6 Rd4 55. Rc3 Rf4 56. Rb3 Qf2 57. Rbb1 b3 58. Nc1 Qd4 59. Bxc4 Rf2
+60. Bf1 Nb4 61. Re2 Kg7 62. Rxf2 Rg8 63. Re2 Qb2 64. Re3 a6 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "2"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. b3 a5 2. d4 g6 3. g3 e5 4. f4 g5 5. Bg2 Ke7 6. Bc6 f6 7. h3 Bh6 8. Bf3 c5 9.
+Qd3 exd4 10. c4 d5 11. Nc3 Qd7 12. Qd1 gxf4 13. Kf2 Qf5 14. b4 b5 15. e3 Nd7
+16. Bg4 Kf7 17. Qd2 Kg6 18. Qe2 Nf8 19. Bb2 dxc4 20. Bxf5+ Bxf5 21. Rd1 dxe3+
+22. Kf3 Bc2 23. Kg2 Kf7 24. bxc5 Bb3 25. Rd3 Bxa2 26. Rd7+ Ne7 27. g4 Bb1 28.
+g5 Re8 29. Rd1 fxg5 30. Rd7 Bg6 31. Qg4 e2 32. Nd1 e1=Q 33. Nc3 Qa1 34. Rd5 Qb1
+35. Ba3 Qb3 36. Qf5+ Nxf5 37. Rh2 Qb1 38. Na2 Qd3 39. Kh1 Qb3 40. Nb4 Qe3 41.
+Rc2 Nd7 42. Kg2 Qd2+ 43. Ne2 Qc3 44. Ng3 Ng7 45. Rf5+ Bxf5 46. Nd5 Qe5 47. Rc1
+f3+ 48. Kf2 Nxc5 49. Nf1 Reg8 50. Rb1 Qe7 51. Nde3 c3 52. Bb2 a4 53. Nxf5 Kf6
+54. Nd2 Qe8 55. Nxg7 g4 56. Kg3 Bxg7 57. Kf4 Qe7 58. Rf1 Kf7 59. Kg3 Kg6 60.
+Nb3 Qe8 61. Kh2 Ne6 62. Re1 axb3 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "3"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. e4 c5 2. Qh5 Qa5 3. Qe5 Qb5 4. Qf6 Qe2+ 5. Bxe2 Nh6 6. Nc3 Rg8 7. Kf1 b5 8.
+b3 Rh8 9. Qb6 Nf5 10. Nh3 Nd6 11. Qxb8 h5 12. Ke1 Kd8 13. Qxa7 h4 14. Nd1 Ba6
+15. b4 Nc4 16. Ng1 Rg8 17. Ne3 Rxa7 18. g4 Nb2 19. c4 Kc8 20. Nh3 f6 21. Ng5
+Kb8 22. e5 d6 23. h3 Bb7 24. Rg1 fxg5 25. Nf5 Ra4 26. Nd4 Nxc4 27. Rf1 Na5 28.
+Nb3 Rxb4 29. a4 Bh1 30. Rb1 Nb7 31. Ba3 Rc4 32. d3 Kc8 33. Bb2 Bg2 34. f4 g6
+35. Ba3 Rd4 36. Ra1 b4 37. Bc1 Rg7 38. fxg5 Bc6 39. exd6 Rh7 40. Bd2 Be8 41.
+Rxf8 Rf4 42. Rc1 Kd8 43. Rc2 Rf6 44. Rc3 Rf4 45. Rc2 Rxf8 46. Na1 Rh5 47. d4 e5
+48. Be3 Rfh8 49. gxh5 Bxa4 50. Bg1 b3 51. h6 Re8 52. Rxc5 e4 53. Kd1 Bd7 54.
+Rb5 Re5 55. Rxb7 Rf5 56. Rxd7+ Kxd7 57. Be3 Kc6 58. Bg1 Rf6 59. Bb5+ Kb7 60.
+Ba6+ Kc6 61. Ke1 Kd7 62. Bc8+ Ke8 63. Kd2 b2 64. Nc2 Kf7 65. Ke2 b1=N 66. Ba6
+Rf2+ 67. Ke1 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "4"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. g4 g6 2. c4 f5 3. Bh3 g5 4. Bf1 Kf7 5. e3 e6 6. Bh3 d5 7. gxf5 g4 8. Qxg4 e5
+9. Qg7+ Bxg7 10. Bg4 Ke7 11. a4 h6 12. Kd1 Kf6 13. Nh3 dxc4 14. Bf3 Qd7 15. Bd5
+Qf7 16. d4 Qf8 17. Bc6 Qd6 18. Bb5 Qa3 19. a5 Qd6 20. f4 c3 21. Nxc3 Bxf5 22.
+Ra3 Qd5 23. Bc4 Be4 24. Kd2 Bf5 25. Ba6 Bb1 26. Ne4+ Ke7 27. Rd3 c5 28. Re1 Qc4
+29. Ng1 Kf8 30. f5 Qb5 31. Bxb7 a6 32. h3 Qxa5+ 33. Ke2 Qc7 34. Nf3 Nd7 35. d5
+Ra7 36. Rb3 Nb8 37. Bd2 Nc6 38. Rb6 Rxb7 39. Nd6 Bf6 40. Rxb7 Na5 41. Rb3 Qa7
+42. Ng1 Qb8 43. Rd1 c4 44. Rb5 Nb7 45. Rc1 Qxd6 46. Rf1 Kg7 47. Re1 Kf8 48. Bc3
+Bc2 49. Bb4 Rh7 50. Kf3 Rf7 51. b3 Qe7 52. Rf1 Rg7 53. Rb1 Bh4 54. e4 Qxb4 55.
+Ne2 Rc7 56. Re1 Kf7 57. Ra5 Bd1 58. f6 h5 59. Ra3 Qa5 60. Rf1 Nc5 61. Ra1 Kg6
+62. Rg1+ Kxf6 63. Rh1 Qb5 64. Ra5 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "5"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. Nc3 f6 2. Nb5 h6 3. d3 c5 4. Na3 Qc7 5. e3 b5 6. Kd2 Qd6 7. Rb1 Qc6 8. e4
+Qe6 9. Nh3 Qe5 10. f3 b4 11. Ng5 hxg5 12. f4 b3 13. Be2 Nh6 14. Ke1 a6 15. cxb3
+g4 16. Kf1 Rh7 17. Nc2 Ng8 18. g3 f5 19. Kg1 Qc7 20. Kf1 d6 21. Rg1 Qd7 22. Ne1
+Ra7 23. Rh1 c4 24. Ng2 Ra8 25. Bf3 Nc6 26. Kg1 Qb7 27. Kf1 Nh6 28. e5 Nb8 29.
+Bd5 Rh8 30. Nh4 Qxd5 31. a3 Qe6 32. Qe2 Qg8 33. d4 Qe6 34. Ng2 c3 35. Qe4 cxb2
+36. Ne3 Kd8 37. h3 a5 38. Kg2 g6 39. Bd2 Ra6 40. Bb4 a4 41. Nxf5 Ke8 42. Qc6+
+Kd8 43. Qxa4 Ra5 44. Qb5 Qxb3 45. h4 Qf3+ 46. Kg1 Qc3 47. e6 Qxd4+ 48. Kh2 Na6
+49. Qe5 Kc7 50. Qxd6+ exd6 51. Rbd1 d5 52. Rb1 Qd1 53. h5 Qe1 54. Be7 Qxg3+ 55.
+Nxg3 Nb8 56. Bd8+ Kd6 57. e7 Ra7 58. Ra1 Ng8 59. h6 b1=R 60. Bc7+ Kd7 61. Be5
+Re1 62. Bc7 Re5 63. Rac1 Re4 64. Be5 Rc7 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "6"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. e3 b5 2. d3 Nh6 3. Na3 Nc6 4. Qd2 Bb7 5. g4 Nb8 6. Qc3 g6 7. d4 Bg7 8. Ke2
+Bf6 9. Kd2 Na6 10. Qc5 Bxd4 11. Kd3 Rb8 12. g5 Nb4+ 13. Ke2 d5 14. Qxb4 c5 15.
+Qe1 Qb6 16. gxh6 Ba6 17. Nh3 Bxb2 18. Qb4 Bc8 19. Qd2 Rf8 20. Nxb5 Bf5 21. c4
+e6 22. Qc3 f6 23. Na3 Ra8 24. Bxb2 Ke7 25. Qe1 Qb3 26. f4 e5 27. Qd2 Qxa2 28.
+Bxe5 Qb3 29. Qb2 Kf7 30. Bb8 Rc8 31. Qd4 Qxb8 32. Qd3 Qxf4 33. Bg2 Be4 34.
+Qxd5+ Ke8 35. Qh5 Bc6 36. Bd5 Qh4 37. Qf5 Qe4 38. Qxc8+ Ke7 39. Kf1 Qf5+ 40.
+Kg1 a6 41. Nb5 Qh5 42. Ra5 Rb8 43. Qg8 Qxh6 44. Qxg6 Rh8 45. Qxh7+ Rxh7 46. Ra2
+Qg7+ 47. Kf2 Kd8 48. Rb2 Rh8 49. e4 Qf7 50. Kf1 Be8 51. Bc6 Qh5 52. Bxe8 Rh7
+53. Nf2 Qe2+ 54. Rxe2 Rb7 55. Rb2 Rb6 56. Bh5 Rb8 57. Nc7 f5 58. Rb1 f4 59.
+Rd1+ Ke7 60. Re1 Rb6 61. Bf3 Rf6 62. Rc1 Kf8 63. Nh3 Rf7 64. Nf2 Rd7 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "7"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. c4 Nf6 2. Nc3 e5 3. e4 h6 4. Qa4 g6 5. Qd1 g5 6. Nd5 Bc5 7. Rb1 Nh7 8. Qe2
+Nf8 9. Nxc7+ Qxc7 10. h4 Nh7 11. Qd1 Qc6 12. hxg5 d6 13. Qe2 O-O 14. Rxh6 b6
+15. d3 Be3 16. fxe3 f6 17. Kd2 Qb7 18. b3 Nxg5 19. Kc3 Rd8 20. Qg4 Rf8 21. Qf5
+Bd7 22. Nf3 Nc6 23. Rh1 a6 24. Nxe5 Nd4 25. Nf3 Qb8 26. e5 Nh3 27. e6 Nc2 28.
+Qd5 Qc8 29. Qa5 Qc6 30. Rb2 Qa4 31. Rxc2 Bb5 32. Ne5 Ng5 33. Rh2 Qxb3+ 34. axb3
+Rae8 35. e4 Rb8 36. Bb2 dxe5 37. Rh7 Nh3 38. Qa1 Bc6 39. Bc1 Bb7 40. Ra2 Nf4
+41. Rh5 Ba8 42. Rd2 Kg7 43. d4 Kg6 44. Be2 Bd5 45. Kb2 Nd3+ 46. Ka2 Bxe4 47.
+Bg4 Rbc8 48. Rb2 Nxc1+ 49. Qxc1 Rxc4 50. Bf3 Ba8 51. Bc6 Ra4+ 52. bxa4 Re8 53.
+Rb1 b5 54. Rh3 bxa4 55. Qc3 e4 56. Rb4 Kg5 57. Qg3+ Kf5 58. Ka1 Rxe6 59. Qg6+
+Kf4 60. Qf5+ Kxf5 61. Rb5+ Kg4 62. Rb7 Re8 63. Rd7 Re7 64. Rc7 Re8 65. Bb7 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "8"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. c3 c6 2. b4 f5 3. d4 a5 4. Ba3 Qb6 5. bxa5 Qc7 6. Bb4 b6 7. Ba3 Qe5 8. c4
+Qxd4 9. h3 Na6 10. e4 Ra7 11. Qc2 Qd1+ 12. Qxd1 b5 13. f3 Nh6 14. Bb4 c5 15.
+Bd2 fxe4 16. Na3 Nc7 17. Rb1 e3 18. g4 Ba6 19. Qa4 Ra8 20. Qb3 e6 21. Ke2 Kd8
+22. Kd1 Bd6 23. Bc3 Ne8 24. Rb2 Bb7 25. Ke2 Bg3 26. cxb5 Kc7 27. Kd1 e2+ 28.
+Kd2 Rxa5 29. g5 Rxa3 30. Rc2 Nf6 31. Kxe2 Rc8 32. Rc1 Nfg4 33. h4 Rxa2+ 34. Qc2
+Rf8 35. Bb4 Ne5 36. Bxc5 Ra7 37. Ke3 Bd5 38. Qg2 Bf2+ 39. Ke2 Bd4 40. Qh2 Rf6
+41. Qf4 Ng8 42. Rb1 Be4 43. b6+ Kd8 44. Qxf6+ Ke8 45. Bh3 Ra5 46. Re1 Bc6 47.
+Qxe5 Kf7 48. Rb1 Rxc5 49. g6+ Kxg6 50. h5+ Kf7 51. Qf4+ Nf6 52. Qe3 Kg8 53. h6
+Kf7 54. Qc1 d5 55. Kd3 Ra5 56. Kc2 Ke8 57. Bxe6 gxh6 58. Qa3 Bd7 59. Rf1 Kd8
+60. Rh3 Ra7 61. Qxa7 Bxb6 62. Rc1 Ba5 63. Qb6+ Ke7 64. Qa7 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "9"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. Nh3 h5 2. f3 Nh6 3. Na3 Rg8 4. g3 Na6 5. f4 b6 6. g4 g6 7. e3 e6 8. d4 Qg5
+9. Nxg5 Nb4 10. Ke2 Nd3 11. h3 Ba6 12. Qd2 f5 13. Qe1 e5 14. Kf3 Nxe1+ 15. Kf2
+exd4 16. gxh5 d3 17. Nc4 d6 18. Ne4 Ng2 19. c3 Kd7 20. b4 Rc8 21. Nb2 c6 22.
+Be2 c5 23. Ng3 d5 24. Kxg2 Ke7 25. a4 Ra8 26. Rd1 Bc4 27. Nxd3 Rd8 28. Bd2 Rh8
+29. b5 Bxb5 30. Bg4 Bxa4 31. Kf3 Bc6 32. Bxf5 gxf5 33. Ne2 Kd6 34. Ndc1 Ke6 35.
+Rh1 Rc8 36. Ng1 a5 37. Nd3 Rh7 38. Be1 Rb7 39. Nb4 Rcc7 40. Ra2 Kd7 41. Kg2 Ba4
+42. Rd2 Kc8 43. Nxd5 Be8 44. Bg3 Bg7 45. c4 Nf7 46. Be1 Rc6 47. Kf1 Ne5 48. Rd3
+Nf7 49. Bd2 Bc3 50. Rxc3 Rcc7 51. Ne2 Rd7 52. Rc2 Ng5 53. Kf2 Kd8 54. Ng3 b5
+55. Rhc1 Nh7 56. Nb6 Rxb6 57. Kf3 Rb8 58. h6 Rc8 59. Rb1 Rd6 60. Be1 Ra8 61.
+Rb3 Rd5 62. Rxb5 a4 63. Ne2 Re5 64. Bf2 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "10"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. g3 Nc6 2. b4 b6 3. c3 e5 4. a3 Qe7 5. h3 Qh4 6. Rh2 Qxh3 7. Qa4 Kd8 8. Qb3
+Qh4 9. d4 g6 10. e4 a6 11. f4 Nb8 12. Be3 exd4 13. Be2 Nc6 14. f5 Bxb4 15. Bb5
+f6 16. Rxh4 Nce7 17. Be2 Ba5 18. Bb5 g5 19. Ne2 d5 20. Kf2 Nc6 21. Nd2 Nb8 22.
+Qd1 h6 23. Rg4 Ke7 24. cxd4 axb5 25. exd5 Nc6 26. Ne4 h5 27. Nc5 Bd7 28. Kf1
+Be6 29. Qd2 Ra7 30. Qb4 Nb8 31. fxe6 c6 32. Nf4 bxc5 33. Ne2 f5 34. Nc1 Bc7 35.
+Ke1 cxd5 36. Kd1 Na6 37. Qc4 Rb7 38. Bd2 Nb4 39. Qf1 Kf6 40. Na2 cxd4 41. Qg2
+Ra7 42. Ke1 Kxe6 43. Qh1 Nc6 44. Qh2 Nf6 45. Nb4 f4 46. Qxh5 Nxg4 47. Qh4 Ba5
+48. Qh2 Rb8 49. Qg2 Ke5 50. gxf4+ Kf6 51. Nxc6 Ke6 52. Bc3 Bb4 53. Nxb8 dxc3
+54. Na6 gxf4 55. Kd1 Kf7 56. Qg3 Ba5 57. Ke2 d4 58. Kd1 Rxa6 59. Qe3 Nf2+ 60.
+Ke1 Rc6 61. Qe4 Bb6 62. a4 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "11"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. f4 h5 2. Na3 c6 3. e3 e6 4. d4 Bxa3 5. Qxh5 Be7 6. e4 a5 7. Bc4 Kf8 8. Qxh8
+Bh4+ 9. Kf1 Be1 10. b4 Qh4 11. Ne2 c5 12. Nc3 Bxc3 13. Ba3 g6 14. bxc5 Qxh2 15.
+g4 Bxd4 16. c6+ Bc5 17. Qh3 Ne7 18. Be2 Kg8 19. c4 Nf5 20. Qd3 Ra6 21. Qxd7 Be7
+22. Rb1 Ng3+ 23. Ke1 Bd6 24. Kd1 Kg7 25. g5 Bc5 26. Bxc5 Nxh1 27. Qxe6 f6 28.
+Kc1 Rxc6 29. Be7 Rc7 30. Bd8 b6 31. Bf1 Na6 32. Qe7+ Rxe7 33. Rb2 Nc5 34. Rb4
+fxg5 35. f5 Qb8 36. Rb2 Qc7 37. e5 a4 38. Rb5 Nd7 39. Rc5 Rxe5 40. Bh3 Re8 41.
+Rd5 Kh8 42. Kb2 Kh7 43. Kc1 Kh6 44. Kb1 Ba6 45. fxg6 Bxc4 46. Bxd7 Qxd8 47. Bh3
+Rh8 48. Rd7 Nf2 49. Rxd8 Bd3+ 50. Kc1 Ba6 51. Bd7 Bc8 52. Kb1 Ng4 53. Kc1 Kg7
+54. Rxc8 Nh2 55. Rd8 g4 56. a3 Kf6 57. Kc2 Rh7 58. Rf8+ Rf7 59. Rh8 g3 60. Rg8
+Rf8 61. Bxa4 Rd8 62. Kb2 Ng4 63. Kc2 Ke7 64. Bc6 Rc8 65. Kb2 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "12"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. a3 Nf6 2. a4 Na6 3. a5 Rb8 4. c3 Nb4 5. Qa4 h6 6. Ra3 Nc2+ 7. Kd1 g6 8. e4
+Ne1 9. Qb5 g5 10. b3 c6 11. b4 c5 12. Be2 Ng8 13. h3 Nf6 14. Bh5 Bg7 15. bxc5
+Ng8 16. g4 a6 17. Bg6 Be5 18. c4 Bc3 19. d3 Ra8 20. d4 Qc7 21. Qb4 Qd6 22. Bxg5
+Qxd4+ 23. Bd2 Qg7 24. Bc1 b5 25. Nd2 Qxg6 26. Ngf3 Bxb4 27. Re3 Kd8 28. Nd4 Bb7
+29. cxb5 f5 30. g5 Nc2 31. N4f3 Qc6 32. h4 Bxc5 33. bxc6 fxe4 34. Rh3 Bd4 35.
+Rh2 h5 36. Bb2 Ba7 37. Ba3 Ne1 38. Rh3 Nf6 39. Nd4 Ng4 40. Ne6+ Ke8 41. Rhg3
+Bb8 42. cxd7+ Kf7 43. Bc5 Bf4 44. Ba3 Nc2 45. d8=N+ Kg6 46. Rxg4 Rc8 47. Nc7 e6
+48. Ke2 Nxa3 49. Reg3 Kg7 50. Nc4 Rh6 51. Nc6 Kh8 52. Rb3 Rh7 53. Nd4 Rd7 54.
+Ndxe6 Rd3 55. Rc3 Rf3 56. Nd8 Ba8 57. Nf7+ Kh7 58. Rg2 Bd6 59. Nd8 Rg3 60. Nce6
+Rf3 61. Rxf3 Bf4 62. Rxf4 Kh8 63. Ng7 Rxd8 64. Rf8+ *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "13"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. g4 h6 2. f3 a5 3. e3 d5 4. Bc4 Bd7 5. f4 c5 6. Bb3 Nf6 7. Nf3 b6 8. Bc4 Bb5
+9. Bxd5 Nbd7 10. Rg1 a4 11. b3 a3 12. Rg2 e6 13. b4 c4 14. c3 Ng8 15. f5 Qh4+
+16. Ke2 Nc5 17. Ng5 Qh5 18. Qh1 Ra5 19. Ke1 exd5 20. e4 f6 21. h4 Qf7 22. Nf3
+Kd8 23. d4 Ke8 24. e5 Nb7 25. Bxh6 Kd8 26. Rg1 Qc7 27. Kf1 Bc6 28. Bc1 Bxb4 29.
+Nh2 Qxe5 30. Nxa3 Rb5 31. Nxc4 Qd6 32. Bf4 Rh7 33. Be5 Kc8 34. Nxd6+ Kd7 35.
+cxb4 Rc5 36. h5 Rb5 37. a3 Ne7 38. Qf3 Nc5 39. Bg3 g6 40. bxc5 Kc7 41. Ne8+ Kb7
+42. hxg6 Rh5 43. Qf2 Ng8 44. Ke1 Rh8 45. Qf3 Rh5 46. Qd1 Kc8 47. Qc1 Bxe8 48.
+Rb1 Ra5 49. Kd2 b5 50. Bf2 b4 51. Nf1 Rh7 52. Qc4 Rh6 53. Rc1 Rh3 54. Ng3 Bb5
+55. Ra1 Kd7 56. Kc1 Bxc4 57. Nf1 Rb5 58. Kc2 Rb3 59. Bg3 Rb7 60. Bh4 Bb5 61.
+Rg3 Bc4 62. Bg5 Nh6 63. c6+ Kc7 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "14"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. f4 c5 2. h3 Qa5 3. b3 Qb5 4. Bb2 d5 5. Be5 f5 6. Bd6 exd6 7. d3 a5 8. h4 Nf6
+9. Rh2 Qc4 10. a4 Nbd7 11. Qd2 Qc3 12. Na3 Nb6 13. Nb1 Kd8 14. b4 Ng4 15. bxa5
+g6 16. d4 Bd7 17. e4 Qb2 18. Qd1 dxe4 19. axb6 c4 20. g3 Ra5 21. Re2 Ke8 22.
+Na3 Be7 23. Rg2 Ra8 24. Nh3 Qc1 25. Ng1 Nh6 26. Ne2 Nf7 27. Rxc1 Be6 28. Qd3
+Bf8 29. Nb1 Ra6 30. Kd2 h5 31. Nbc3 g5 32. Qxe4 Kd7 33. Rd1 Ra8 34. Rg1 Ra7 35.
+Qf3 Rh6 36. fxg5 Bd5 37. Nb1 Ra8 38. c3 Rh7 39. Qd3 Ke6 40. Qe3+ Be4 41. Qf2
+Rh8 42. d5+ Bxd5 43. Bg2 Ke5 44. Bf3 Rb8 45. Rde1 f4 46. Rh1 Ke6 47. Reg1 Re8
+48. Qc5 fxg3 49. Qc6 g2 50. Rh2 Bxc6 51. Kd1 Rb8 52. Rgxg2 Bd5 53. Kd2 Nd8 54.
+Rg3 Bxf3 55. Nc1 Rh7 56. Rf2 Bh1 57. Rh3 Rd7 58. Kc2 Kd5 59. Re3 Nc6 60. Rf5+
+Ne5 61. Re2 Ra8 62. Rf1 Nd3 63. Nxd3 Bh6 64. Rh2 Rb8 65. Nf2 Re8 66. Na3 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "15"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. g4 Nf6 2. d3 a6 3. Be3 d6 4. Bd4 Nc6 5. Bb6 Nd7 6. b4 Ra7 7. f3 cxb6 8. e4
+h6 9. Be2 Qc7 10. Bf1 h5 11. a4 g6 12. gxh5 Nd8 13. Ke2 Nc5 14. Na3 Nxe4 15.
+Ke1 b5 16. c4 f5 17. Nh3 Qc6 18. Ng5 Qb6 19. c5 Nf7 20. Nc2 Rh7 21. c6 Qd8 22.
+hxg6 Ne5 23. Ke2 Nxc6 24. axb5 Nb8 25. b6 Nf6 26. Ne3 Ng4 27. Nh3 f4 28. Bg2
+Bd7 29. Ke1 Qxb6 30. Ra2 Nxe3 31. Qa4 Nd5 32. Qa5 Nc3 33. Qg5 Qa5 34. Nf2 Bc8
+35. Qd5 Rh3 36. Ra4 b6 37. Ra3 Rh8 38. Ra1 Nc6 39. Qh5 Bg7 40. Qc5 Qb5 41. Qf5
+Rc7 42. Qc5 Nd1 43. h3 Bxa1 44. Qe3 Nxe3 45. Rg1 Nxg2+ 46. Kd2 Qf5 47. Rh1 Qe4
+48. Rd1 Bb7 49. Ng4 Rc8 50. Nf2 b5 51. Rh1 Nd4 52. Rf1 Bc3+ 53. Kd1 Nc2 54. Re1
+Nh4 55. dxe4 e5 56. Nd3 Bxe1 57. Kc1 Rh6 58. Kb1 Nd4 59. Ka2 Rh7 60. gxh7 Ba8
+61. Nc1 Ne6 62. h8=N Rc7 63. Nb3 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "16"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. g3 h5 2. h3 a5 3. b4 f6 4. h4 b5 5. Bh3 Na6 6. g4 c6 7. Nc3 hxg4 8. d3 f5 9.
+Bxg4 e5 10. Bf4 Kf7 11. Bh5+ Ke7 12. Kd2 Ke6 13. a4 Bd6 14. axb5 Qf6 15. Ke1
+axb4 16. Rxa6 Qe7 17. f3 Qf6 18. Qd2 Qf7 19. Bxf7+ Kf6 20. Bxg8 Bf8 21. Kf2 g6
+22. Ne4+ fxe4 23. Ra5 exf3 24. bxc6 fxe2 25. Ra7 e1=B+ 26. Kg2 e4 27. Qe2 Bg7
+28. dxe4 Bb7 29. Bh6 Raxg8 30. Bc1 Bg3 31. Ra8 Ke7 32. Nh3 Rh6 33. Qd1 dxc6 34.
+Ra1 Rxh4 35. Qd2 Bh8 36. c3 Rd8 37. Rb1 Bc7 38. Rb2 Rg8 39. Rd1 Kf8 40. Qd7 c5
+41. Rf2+ Bf4 42. Qc7 Bc6 43. Qxf4+ Bf6 44. Qd2 Rgh8 45. Re2 Bd7 46. Kh2 Kg8 47.
+Rg1 bxc3 48. Kg3 Bc8 49. Qd4 R8h7 50. Be3 Rd7 51. Bc1 Rg4+ 52. Kh2 Rxd4 53. Rf1
+c4 54. Bf4 Rd5 55. Rg1 Rgg5 56. Re3 Rg3 57. Bc7 Rd4 58. Bd6 c2 59. e5 Rd3 60.
+e6 Be5 61. Ng5 Ra3 62. Nh7 Bb2 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "17"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. g3 d6 2. d3 Bh3 3. b4 Nh6 4. g4 Rg8 5. Nf3 Qd7 6. b5 Rh8 7. c4 e5 8. c5 f6
+9. Nh4 f5 10. Nf3 Nxg4 11. Be3 h5 12. Qd2 Bg2 13. Qc2 Kf7 14. a4 Nh6 15. Qc3
+Kg8 16. Nfd2 Bf3 17. d4 f4 18. a5 Kh7 19. Qd3+ Qf5 20. Qe4 Qg6 21. Qf5 Bg4 22.
+Qxh5 a6 23. b6 Qe8 24. Nf3 Bd7 25. Ra2 Qe6 26. Ng5+ Kg8 27. Ra3 Qg6 28. h4 Qf6
+29. Rc3 cxb6 30. c6 bxa5 31. Rc5 exd4 32. Bc1 bxc6 33. Rd5 Qe5 34. Bb2 Qf6 35.
+Rc5 d5 36. Bh3 Ra7 37. Rc2 Bc8 38. Bd7 Qxg5 39. Rh2 g6 40. Bxd4 Bd6 41. Be5 Qe7
+42. Kd1 Kf7 43. Bxc8 Rg8 44. Bf6 Ke8 45. Bg5 Nf5 46. Bxe7 a4 47. Rc4 Rb7 48.
+Bd7+ Rxd7 49. Nc3 Be5 50. Ba3 Rd8 51. Bf8 gxh5 52. Ne4 Nd6 53. Nd2 Nxc4 54. e4
+Rg3 55. Nb1 Rg5 56. Bb4 Rg7 57. Ba5 Bb2 58. Kc2 Ra7 59. Rh3 Nb6 60. Kd2 Rg7 61.
+Bxb6 Rgd7 62. Ba7 Ba3 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "18"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. Nf3 d5 2. Nc3 f5 3. Nb1 Kd7 4. Nc3 Qe8 5. h3 g6 6. Ng5 e6 7. e3 Nf6 8. b3
+Ng8 9. Nb1 Bg7 10. Nf7 Bd4 11. a3 Qf8 12. Bd3 Ke8 13. c4 Bf6 14. g3 a5 15. Qf3
+Nh6 16. Nxh6 Bd8 17. Qd1 Qxa3 18. Rh2 d4 19. Qe2 Bf6 20. Rg2 Ra6 21. Rh2 Bg7
+22. Nc3 Be5 23. Ra2 Kf8 24. Rc2 Qd6 25. Nb1 b5 26. f4 b4 27. Qf3 Nd7 28. Re2
+Rb6 29. exd4 Bb7 30. Qd5 Bc6 31. Ra2 Bxd4 32. Ba3 Ne5 33. Qc5 bxa3 34. Re4 Bd5
+35. Nc3 Rg8 36. Rb2 Rb7 37. g4 Rb5 38. g5 Rb7 39. Bc2 Rg7 40. Nb1 Bxe4 41. Qxc7
+Re7 42. d3 Nd7 43. Qxd7 Qd5 44. cxd5 Rc7 45. Nxa3 Ba7 46. Qa4 Rc3 47. Qc4 Rxb3
+48. Kd2 Bxd3 49. Qc7 Ke8 50. Qc6+ Kd8 51. Qb7 Bc5 52. Qc7+ Kxc7 53. d6+ Kb6 54.
+Ke1 Be2 55. Ra2 Bb5 56. Bxf5 Re8 57. Nc4+ Ka7 58. Nd2 gxf5 59. Nf7 Rb2 60. Ne4
+Bd4 61. Nd2 Rxa2 62. Nh8 Rd8 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "19"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. b3 e6 2. e4 d5 3. f3 d4 4. Ba3 Bc5 5. Be2 Kd7 6. c3 h6 7. Bc4 Bb6 8. Bd5
+exd5 9. Bc1 c5 10. cxd4 cxd4 11. a3 f6 12. a4 d3 13. Ne2 Qf8 14. Na3 Bf2+ 15.
+Kf1 Ke6 16. Nb5 Qd6 17. Nc7+ Ke7 18. Ra3 Rh7 19. Ra2 Bd4 20. Ke1 Nd7 21. g4 a5
+22. Ba3 Rb8 23. Rg1 Ba7 24. Rb2 b6 25. h3 Ne5 26. Qc2 Ba6 27. Rb1 Rf8 28. f4
+Nc4 29. Rg3 Nxd2 30. Kf2 Ra8 31. Rf3 Rc8 32. Qb2 Rxc7 33. f5 Qc5+ 34. Kg3 g5
+35. Ra1 Qd6+ 36. Kf2 Nb1 37. Rxb1 Kd7 38. Nf4 Qc6 39. Bc5 Bb5 40. Bd6 Qc3 41.
+Ng2 Qc4 42. Qa3 h5 43. Be7 Qc3 44. Ra1 hxg4 45. hxg4 Rh4 46. Qc5 Rxg4 47. Ne3
+Qd2+ 48. Kf1 Nxe7 49. Qd6+ Ke8 50. Qxe7+ Kxe7 51. Rf4 Rc1+ 52. Rxc1 Kd7 53. Rc6
+dxe4 54. Nd5 Qxf4+ 55. Ke1 Qh2 56. Rxf6 Qh1+ 57. Kf2 Qh3 58. Rxb6 Rg2+ 59. Kf1
+Rd2+ 60. Kg1 Ke8 61. Nb4 Bd7 62. Nc2 Rg2+ 63. Kf1 Qg3 64. b4 g4 65. f6 d2 66.
+Rd6 Bb5+ 67. Rd3 Be3 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "20"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. c4 Nh6 2. b4 e5 3. a3 f6 4. Qb3 a5 5. Qg3 Ng4 6. Qf3 Kf7 7. g3 b5 8. Bh3 Ke6
+9. Qd3 Be7 10. Qc3 c6 11. Ra2 axb4 12. Bg2 g6 13. Nh3 Qb6 14. Qc2 Qa6 15. Bf3
+c5 16. Bc6 Qa7 17. Qd1 f5 18. e3 Re8 19. Qe2 Na6 20. Ng1 Nh6 21. Be4 Qc7 22. d4
+Bf8 23. Bb2 Qa7 24. cxb5 cxd4 25. Bxf5+ Kf7 26. e4 Bg7 27. Qd2 d6 28. Ke2 Kf6
+29. Ra1 Bf8 30. a4 Ng8 31. Bc1 Qc5 32. Qxb4 d3+ 33. Ke1 Bxf5 34. b6 Bg4 35. Ba3
+Rac8 36. Nh3 g5 37. Kf1 Qe3 38. Bb2 Bxh3+ 39. Kg1 Ke6 40. Qb3+ Rc4 41. a5 Ke7
+42. Ba3 Qxf2+ 43. Kxf2 Bf1 44. Rxf1 Rc6 45. Qd5 Ra8 46. Re1 Rac8 47. Qf7+ Kd8
+48. Qh5 Rc1 49. Ra2 Nb8 50. Bc5 Nd7 51. Ke3 Rc2 52. Rd1 Nxb6 53. a6 d2 54. Bb4
+Rb2 55. Kd3 Rc7 56. Ke2 Rcc2 57. Rh1 d1=N+ 58. Nd2 Nd7 59. Rg1 Be7 60. Qxh7 Rc8
+61. Qg7 Rc3 62. Qh8 Nc5 63. Bxc3 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "21"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. e3 a6 2. Bxa6 e5 3. d3 b5 4. Nh3 g5 5. d4 Nh6 6. Nd2 c5 7. O-O Qf6 8. Nb3 g4
+9. Qd3 Rg8 10. a4 Rg7 11. Qg6 Bb7 12. Qxh7 Qg6 13. c4 Qc2 14. Qf5 Qxb2 15. Qc2
+Nc6 16. e4 f5 17. Ra3 bxc4 18. Bxb7 Na5 19. Bd5 Kd8 20. Qc3 Nc6 21. Be6 cxd4
+22. Qe1 Rg5 23. Qd1 Na7 24. f4 Rh5 25. Be3 Be7 26. Qe2 gxh3 27. Qe1 Bd6 28. Qa1
+Rh4 29. Rb1 Rb8 30. Rf1 Kc7 31. Bxd7 Rb7 32. Rb1 Qxa1 33. Bc1 Rb4 34. Nc5 Rg4
+35. Be3 dxe3 36. Rd3 Rb2 37. Rdd1 Rb4 38. exf5 Qxa4 39. Be6 Qb5 40. Rd5 Nxf5
+41. Kh1 Rg6 42. Ne4 e2 43. Rf1 Ng3+ 44. hxg3 Qd7 45. Rd4 Rb8 46. Rb1 Ra8 47.
+Bf7 Nc8 48. Rb3 Ra3 49. Rb5 Ne7 50. Rb1 exf4 51. Nf2 Qc8 52. gxh3 Rf6 53. Re1
+Kb7 54. Bg6 Rc3 55. Kh2 Rf5 56. Be8 Ka8 57. Re4 Rg5 58. R4xe2 Rd3 59. Nh1 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "22"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. a3 f5 2. a4 g6 3. h4 Kf7 4. g3 Nc6 5. Bh3 g5 6. Rh2 Ne5 7. Rg2 Bh6 8. e3
+gxh4 9. c3 Nf6 10. d3 c5 11. Bg4 Kg7 12. Rh2 Rf8 13. Bh5 Nfg4 14. Qf3 Qa5 15.
+Bxg4 Nxg4 16. Ne2 Qb4 17. Qxb7 Rh8 18. Qd5 Qb8 19. Bd2 Ne5 20. Ra2 Bg5 21. Qe6
+hxg3 22. d4 a6 23. Qb6 d5 24. Kf1 a5 25. Qc7 Qxc7 26. dxe5 f4 27. f3 Qd7 28. c4
+Rf8 29. Rh6 Ra7 30. Ra6 Rf5 31. Kg1 Qxa4 32. Re6 Ra6 33. Nc1 Rc6 34. b3 Qxc4
+35. Ra3 Bd7 36. exf4 Qb4 37. Rxe7+ Rf7 38. Bxb4 Re6 39. Bc3 h5 40. Ra4 Rd6 41.
+Bxa5 Bxe7 42. b4 Rh6 43. Ra3 h4 44. Nb3 Rh5 45. Ra4 Rg5 46. N1d2 Rf8 47. Nc4 h3
+48. Kf1 Rh8 49. Na1 Rh6 50. Bc7 Bf6 51. Ra3 Rxe5 52. Ra4 Re8 53. b5 h2 54. Nd6
+Re2 55. Rd4 Ra2 56. Ne8+ Kg6 57. Bb6 Rf2+ 58. Ke1 c4 59. Ng7 Be5 60. Ba7 Rh4
+61. f5+ Kh7 62. f4 Rd2 63. Bc5 Ra2 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "23"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. f4 f6 2. a3 g5 3. h4 d5 4. c4 b5 5. f5 Nh6 6. Qc2 Bd7 7. Rh2 Nc6 8. hxg5 b4
+9. Qd1 e6 10. gxf6 Qc8 11. Rxh6 Qd8 12. Qb3 e5 13. Rh4 Be6 14. Rh1 Bd7 15. Rh2
+Bc5 16. Nc3 Nd4 17. axb4 Rc8 18. Qa2 Nxf5 19. Nh3 Bd4 20. Qa3 Kf7 21. Rh1 Rb8
+22. Ne4 Re8 23. Qe3 Ng3 24. Nef2 Nxh1 25. Qf3 Bg4 26. cxd5 Bxb2 27. Qg3 Qd6 28.
+Ra5 Bd4 29. Qe3 Qxf6 30. Kd1 Bb2 31. Bxb2 Re6 32. Ng1 Kg7 33. Qc5 Qf8 34. Kc2
+Kg6 35. e4 Qd8 36. Ba1 Re8 37. Kb3 Bf3 38. Ra3 Rb5 39. Bb2 Nxf2 40. Nh3 Rb7 41.
+d6 Qd7 42. g4 Kg7 43. Rxa7 Nxh3 44. Qc4 Rg8 45. Ra4 Rc8 46. Be2 Rd8 47. Qd5 h5
+48. Qc5 Qxd6 49. Ra2 Qf8 50. d3 Rd7 51. Kc4 Qf4 52. Kb3 Qg5 53. Bxe5+ Kg6 54.
+gxh5+ Kh6 55. Ra6+ Qf6 56. Qe7 Qb6 57. Bb2 Rxe7 58. e5 Kxh5 59. Kc4 Qe6+ 60.
+Rxe6 Rxb4+ *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "24"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. c3 a6 2. d3 f5 3. a3 Kf7 4. Qd2 h6 5. e4 b5 6. Qe3 Rh7 7. Qf4 d6 8. Bd2 Bd7
+9. Kd1 c5 10. Qf3 Kg6 11. Nh3 Qa5 12. a4 h5 13. Be3 h4 14. Qe2 Kf7 15. Na3 Be6
+16. Bc1 Bc8 17. Qf3 c4 18. dxc4 Be6 19. Ke1 Bd7 20. Be2 Be6 21. b3 bxc4 22. Be3
+Qc5 23. Bd1 Ke8 24. Qg3 cxb3 25. Nb1 Qd5 26. Bc2 f4 27. Ba7 Bc8 28. Qd3 Kd8 29.
+Na3 bxc2 30. f3 c1=B 31. c4 Kd7 32. Qd2 Rh6 33. Ke2 Rxa7 34. e5 Kc6 35. g4 Kb6
+36. g5 Bxh3 37. e6 Bb2 38. Nc2 Bxa1 39. Qd4+ Qxd4 40. Rg1 Bf1+ 41. Rxf1 Rb7 42.
+Rd1 Qb2 43. Rh1 Nc6 44. h3 Qc1 45. Ne1 Kc5 46. Kd3 Qxe1 47. Kc2 Rb1 48. Rxe1
+Nd4+ 49. Kxb1 Rf6 50. Kc1 Ne2+ 51. Kd2 Ng3 52. Re3 g6 53. Re4 Nxe4+ 54. Ke1 Kb4
+55. fxe4 Rf5 56. Kf2 Kc3 57. a5 Rxg5 58. Ke2 Rd5 59. e5 dxe5 60. cxd5 Nf6 61.
+Ke1 Kd4 62. Kd2 Ne4+ 63. Kc1 Nc3 64. Kc2 e4 65. Kc1 f3 66. Kc2 Nb1 67. Kc1 Kc3
+68. d6 Kb3 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "25"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. b3 d6 2. Nc3 e5 3. Nd5 Kd7 4. f3 Qf6 5. e4 Qe6 6. h4 Qh3 7. Ne3 Qh2 8. Kf2
+Qf4 9. Nd5 Qh6 10. Rb1 f6 11. d3 a5 12. Ne7 Qd2+ 13. Be2 Na6 14. Nxg8 Ra7 15.
+Rh3 Qxc2 16. Bh6 gxh6 17. Nxf6+ Kc6 18. Nxh7 Nb8 19. g3 Qxb1 20. a4 Bxh3 21.
+Qf1 Ra6 22. Nxh3 Kc5 23. Ng1 Rc6 24. Ke3 Qc2 25. Nf6 Qa2 26. Qh3 h5 27. Bf1
+Qxa4 28. d4+ Kb4 29. dxe5 Qxb3+ 30. Kf4 Rc2 31. Nd5+ Ka3 32. Qe6 Re2 33. Qc8
+Qd1 34. Ne3 Qa1 35. exd6 Qf6+ 36. Qf5 Rg2 37. Nh3 Rc2 38. g4 Nc6 39. Nxc2+ Ka2
+40. d7 Kb1 41. Ne1 Qxf5+ 42. gxf5 Nb4 43. Nf2 Be7 44. Bg2 a4 45. Nh3 Rg8 46.
+d8=B Nc2 47. Ke5 Bd6+ 48. Ke6 Be5 49. f4 Rh8 50. Bf3 Rh6+ 51. Bf6 Bc3 52. Bd1
+Ka1 53. Kd7 c6 54. Bf3 Be5 55. Be2 Nb4 56. Ng5 Rg6 57. Bf3 Na2 58. Nh3 Nc3 59.
+Bd8 Nd5 60. fxg6 Ka2 61. Bf6 Nc3 62. Kc8 Kb3 63. Ng5 Kb2 64. g7 Bc7 65. g8=Q b6
+66. Kd7 Be5 67. Bg7 b5 68. Kc8 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "26"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. Nc3 a6 2. a3 h5 3. g4 c6 4. f3 Rh7 5. Bh3 g5 6. e4 f6 7. Kf1 Rg7 8. b4 e6 9.
+Ra2 b6 10. d4 Bb7 11. Bd2 Ke7 12. Qb1 Nh6 13. Be1 Kd6 14. Nce2 Rh7 15. Bh4 Rh8
+16. Qe1 Bc8 17. Bf2 Qe8 18. d5 exd5 19. Bh4 Qd8 20. b5 Ke7 21. Ra1 Bb7 22. Qf2
+c5 23. bxa6 Nc6 24. Qe3 Kd6 25. Ra2 Nb8 26. exd5 Kxd5 27. Bg2 c4 28. Qd2+ Ke5
+29. Qd5+ Kxd5 30. gxh5 Ng4 31. Nd4 Bxa3 32. fxg4+ Ke5 33. Nde2 Kd6 34. Rb2 Rg8
+35. Bxg5 Qf8 36. Rb1 Rg7 37. Bd2 Ra7 38. Bh3 Bxa6 39. Bg2 Qf7 40. Rb5 Rg8 41.
+g5 Bc1 42. Bf3 Qe7 43. Bf4+ Ke6 44. Nxc1 Rc7 45. h6 Bxb5 46. Bg3 Qa3 47. c3 Ke7
+48. Nb3 Bc6 49. Bh4 Qb4 50. Bh5 Kd6 51. Bg3+ Ke6 52. Bf7+ Ke7 53. Kf2 Rd8 54.
+Nf3 b5 55. cxb4 Bxf3 56. Rd1 Re8 57. Re1+ Kd8 58. Na1 Rg8 59. Ke3 Ra7 60. Be8
+Na6 61. Rc1 Bc6 62. Bg6 d6 63. Rd1 Rf7 64. Be1 Rd7 65. Rd2 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "27"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. d4 Nf6 2. Be3 h5 3. Bg5 e6 4. Qc1 e5 5. a3 Qe7 6. c3 Qe6 7. Kd2 d5 8. Bh4 g5
+9. Ke3 e4 10. Ra2 c5 11. Qc2 Rh6 12. b3 Bg7 13. Rb2 Qe5 14. f3 Qe7 15. Bxg5 b5
+16. c4 Kd8 17. Bxf6 Ke8 18. cxd5 Kd8 19. Be5 b4 20. h3 Qb7 21. Bh2 Re6 22. d6
+Qd5 23. g4 Rh6 24. d7 h4 25. Kf2 Bxd7 26. g5 Na6 27. Qd3 Be6 28. Nd2 Qxd4+ 29.
+e3 Kc8 30. Qxa6+ Kd8 31. Bg2 Qxe3+ 32. Kf1 Bd7 33. Bd6 c4 34. Bf8 Rh7 35. bxc4
+Qxg5 36. fxe4 Bf5 37. Bc5 Be5 38. Qb7 Bd7 39. Bxa7 bxa3 40. Qb5 axb2 41. Qa6
+Ba4 42. Qb6+ Kc8 43. Qe6+ Kc7 44. Rh2 f5 45. Kf2 Bf6 46. Ngf3 Be5 47. Nf1 Qd2+
+48. N1xd2 Rf7 49. Qg6 Bb3 50. Qh6 Re8 51. Bb8+ Kd7 52. Ke2 Bxh2 53. Bh1 Ba2 54.
+Qc6+ Kd8 55. Bf4 Ree7 56. Bh6 Rd7 57. Bf8 Ra7 58. Qa4 Bb1 59. Ne1 Rfd7 60. Qc2
+Bc7 61. Qxb2 Bg3 62. Bd6 Kc8 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "28"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. g3 c5 2. f3 e5 3. h4 Nh6 4. b3 Qf6 5. e3 Qa6 6. Ba3 b6 7. b4 e4 8. c3 Qxa3
+9. b5 Qa5 10. Bc4 Rg8 11. Qb3 Rh8 12. Ke2 Bb7 13. fxe4 Bd5 14. Qa4 Bc6 15. Qb4
+Kd8 16. e5 cxb4 17. Be6 d6 18. a3 Be4 19. Rh2 Bg2 20. Kf2 Be4 21. d3 Qa4 22.
+axb4 Be7 23. Ke1 Bg6 24. Nd2 Be4 25. Kf2 Bf6 26. d4 Bb7 27. Bh3 d5 28. Kg2 Nd7
+29. Bf5 Nb8 30. Bg4 Bc8 31. Nc4 Rg8 32. Re1 Kc7 33. Nxb6 Qa5 34. Nh3 g6 35. Bf5
+axb6 36. h5 Qa4 37. exf6 Rf8 38. Kf2 Kd8 39. Ng5 Qa6 40. Rc1 Qa2+ 41. Ke1 Qe2+
+42. Rxe2 Ra1 43. Rd2 Nd7 44. e4 Ne5 45. Kf2 Ra4 46. Rb1 Nc4 47. Rg1 Be6 48. Bh3
+Nd6 49. Re2 Nxb5 50. e5 Nxc3 51. Bf1 Ra7 52. Re4 Rc7 53. Bb5 Nf5 54. hxg6 Rg8
+55. Bf1 Rb7 56. Kf3 hxg6 57. Bh3 Nh6 58. Rc1 Bd7 59. e6 Ke8 60. Re3 b5 61. g4
+Rb6 62. exf7+ Kd8 63. Re2 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "29"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. e4 e5 2. Ne2 g5 3. Nec3 g4 4. f4 Nf6 5. d4 a6 6. Bd3 h5 7. Bd2 Ra7 8. Kf2
+Nc6 9. Ke3 Bh6 10. Ne2 Nb4 11. dxe5 Ra8 12. exf6 Rh7 13. Be1 Bxf4+ 14. Kf2 d5
+15. Na3 Nxa2 16. h4 Qe7 17. Bb5+ Qd7 18. b3 Nc1 19. Bd3 Qe6 20. Bc3 Qd6 21. Kg1
+Qc6 22. Nc4 Kd7 23. Nd4 Be5 24. Nd6 Bxd6 25. Nxc6 Bb4 26. Qf3 Bf8 27. g3 Rb8
+28. Qe3 a5 29. Rxc1 b6 30. Kh2 Rb7 31. Rhd1 dxe4 32. Qf2 Ba3 33. Qc5 exd3 34.
+Qe3 Kd6 35. Qf4+ Ke6 36. Rxd3 Rg7 37. Bd4 Ra7 38. Bb2 Bd6 39. Qd4 Rg8 40. Re1+
+Be5 41. Qxb6 cxb6 42. Rh1 Rg5 43. Rd8 Bxf6 44. Bc1 Rf5 45. Re8+ Kd6 46. Kg1 Re7
+47. Rg8 Bb2 48. Nxa5 Rc7 49. Rh8 Kd7 50. Bh6 Ba6 51. Rc8 Rb5 52. c4 Be5 53.
+Rxc7+ Ke8 54. Kf1 Bxg3 55. Bg5 Rxb3 56. Rd7 Bxc4+ 57. Kg1 Rb4 58. Re7+ Kf8 59.
+Bd2 Rb2 60. Kg2 Bxh4 61. Re2 f5 62. Re3 Bd8 63. Rf1 Be2 64. Kh2 Rb1 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "30"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. f3 d5 2. Nh3 c6 3. a3 g6 4. Rg1 f5 5. d3 Qd7 6. d4 h5 7. Rh1 e5 8. Ng1 a6 9.
+Kf2 Bd6 10. b4 Qe6 11. Qe1 Kf7 12. Bg5 Qd7 13. b5 Nf6 14. Bd2 axb5 15. c4 c5
+16. cxb5 Qxb5 17. Qd1 Kg8 18. Kg3 Ng4 19. Qa4 Kg7 20. Qxb5 Kh7 21. h3 Ra6 22.
+Qa4 Rb6 23. Qc6 cxd4 24. Qb5 Nf6 25. Qb2 Rd8 26. Bb4 Rd7 27. Qc2 Ne8 28. Qe4
+Nf6 29. f4 fxe4 30. Bc3 Kg7 31. a4 h4+ 32. Kh2 Bf8 33. Ba5 Bc5 34. e3 Ne8 35.
+Nf3 Rf6 36. Be1 Rf8 37. a5 Kh7 38. Bd2 Bd6 39. Ne1 Bc5 40. a6 Kh8 41. g3 Rxf4
+42. Nc2 Rd8 43. Nca3 Rf6 44. Bb4 Bd7 45. Nc4 Nxa6 46. Na5 d3 47. Ra4 b5 48. Nc6
+Rf2+ 49. Kg1 Rc8 50. Ne7 Bc6 51. Kxf2 Rc7 52. Be1 d4 53. Kg2 Bd5 54. Kg1 Bxe7
+55. Ba5 Bf8 56. Rxd4 Ra7 57. Rc4 Rh7 58. Rxe4 Bc5 59. Rd4 Nd6 60. Bc7 Nxc7 61.
+g4 Kg8 62. Rf4 Bf7 63. Nc3 Ba3 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "31"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. f3 h6 2. Na3 h5 3. e4 Rh6 4. Bd3 Re6 5. Nb5 h4 6. Nd4 c5 7. Nxe6 Qb6 8. a3
+Qa5 9. Kf1 c4 10. Rb1 Nc6 11. b4 c3 12. Nxg7+ Bxg7 13. Ke1 b5 14. Bb2 cxb2 15.
+Be2 Be5 16. f4 f6 17. fxe5 fxe5 18. Bd3 Kf7 19. h3 Kg7 20. bxa5 Kf7 21. c4 Kg7
+22. Bf1 Nh6 23. Ne2 Kh8 24. Ng1 Nf5 25. Qc1 Kg7 26. Ke2 Kf8 27. Qd1 e6 28. a4
+Ng3+ 29. Kf2 b4 30. Ne2 Nb8 31. Qc1 Kg8 32. Nf4 exf4 33. Kg1 d5 34. a6 bxc1=N
+35. Bd3 Nh5 36. g3 Bb7 37. g4 Nxd3 38. c5 Nxa6 39. Rb3 Ng3 40. Rxd3 Nh5 41. Rb3
+Rc8 42. Rf3 e5 43. Rg3 Rxc5 44. Rc3 Rxc3 45. Kg2 Rb3 46. g5 Kf7 47. Kh2 Ke7 48.
+g6 Ke6 49. exd5+ Kf5 50. d4 e4 51. g7 Rg3 52. Rd1 Nxg7 53. Rh1 Re3 54. a5 Bc6
+55. Rc1 Kf6 56. Kh1 f3 57. Rb1 Nc7 58. Rxb4 Nge8 59. Rb3 Bb5 60. Ra3 Kg5 61. d6
+Ng7 62. Ra4 Nge6 63. Rb4 Rb3 64. d5 Kg6 65. Rd4 a6 66. dxe6 Kf6 67. Rxe4 Rd3
+68. Rd4 Re3 69. Rd5 Bd7 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "32"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. d4 b6 2. Nh3 h6 3. Nc3 c5 4. b4 cxd4 5. Rb1 d6 6. Nf4 Ba6 7. Be3 g5 8. Ra1
+d3 9. Qc1 e5 10. Kd2 Bc8 11. Nb5 Be7 12. Nxd6+ Kf8 13. Ng6+ fxg6 14. Qe1 Bf5
+15. Qd1 Nf6 16. Bc5 Nfd7 17. h4 Qc7 18. Nb7 Rh7 19. Ke1 g4 20. Kd2 Kg8 21. f4
+Be6 22. a4 exf4 23. Qc1 g5 24. b5 a6 25. Bd4 h5 26. e4 Rh8 27. Qa3 Bf7 28. Kd1
+dxc2+ 29. Ke2 Rh7 30. Be5 c1=N+ 31. Rxc1 Nxe5 32. Rc5 bxc5 33. Qa2 Ng6 34. Qb2
+Bd8 35. bxa6 Rg7 36. e5 Ne7 37. Kd2 Ra7 38. Ke2 Bb3 39. Rg1 Rxb7 40. Qxb3+ Kf8
+41. Qc3 Nbc6 42. Qa3 g3 43. a5 Qb8 44. Kd2 Kg8 45. Bd3 Kf7 46. Kc3 Bb6 47. Kc4
+f3 48. Bf5 Nxf5 49. e6+ Kxe6 50. Kb3 Nxa5+ 51. Qxa5 Qe5 52. Rf1 Nh6 53. Qxb6+
+Rxb6+ 54. Kc2 Rxa6 55. gxf3 Rg8 56. Rh1 c4 57. Kc1 Qf5 58. Re1+ Kd7 59. Rf1
+Raa8 60. Re1 Qc2+ 61. Kxc2 Rge8 62. Kd2 Re4 63. Kd1 Kd8 64. f4 Nf7 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "33"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. e3 g5 2. Ba6 Nh6 3. Bf1 g4 4. Bd3 e5 5. Nh3 f5 6. Bb5 a6 7. Rf1 Nf7 8. Bxd7+
+Kxd7 9. d3 Rg8 10. Nf4 h5 11. Na3 Nd6 12. Rb1 Ke8 13. Ne6 Rh8 14. h3 g3 15. c4
+Rg8 16. f4 Rg6 17. Bd2 exf4 18. Qg4 Rxe6 19. Rc1 b6 20. Qxh5+ Ke7 21. c5 fxe3
+22. Rf4 Bh6 23. Qf7+ Nxf7 24. Rf2 a5 25. Bxa5 Bf4 26. Rd2 Rg6 27. Ke2 Rd6 28.
+Ra1 Kd7 29. h4 c6 30. Nc4 Rxd3 31. Bc3 Qf6 32. Rg1 Qg5 33. Nd6 Bxd6 34. cxd6
+Qh5+ 35. Kxd3 Qh7 36. Bb4 Nd8 37. Rf1 e2 38. Rf2 Qg6 39. Rf1 Nb7 40. a3 Ra6 41.
+Ba5 Qg5 42. Rg1 Nc5+ 43. Kc3 e1=N 44. Rd5 Qe3+ 45. Kb4 Nc2+ 46. Kc4 Nd3 47.
+Rxd3 Ke6 48. a4 Nd7 49. Kb3 Qe2 50. Ra1 Ke5 51. Rb1 Qh5 52. Be1 Nf8 53. Rxg3
+Nxe1 54. Ka2 Qe2 55. a5 Be6+ 56. Rb3 Nd7 57. g3 Ke4 58. h5 Ne5 59. d7 f4 60.
+Rd1 Rxa5+ 61. Kb1 Qb5 62. Rxe1+ Kd5 63. Rf1 Qa4 64. Rff3 Nd3 65. Rc3 Qe4 66.
+Rb3 Ra2 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "34"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. c4 c5 2. a4 Nf6 3. Qb3 g6 4. Qb5 Nd5 5. Qxc5 e5 6. d4 a5 7. Na3 Bh6 8. Qxd5
+O-O 9. Qe6 Kg7 10. g4 Bxc1 11. Nh3 Re8 12. Qb6 d6 13. Qb3 d5 14. Qc2 Qd6 15. b3
+Rg8 16. Qd1 Bxg4 17. Rg1 Bxh3 18. Ra2 exd4 19. Qxc1 Bg4 20. Qc2 Kh8 21. Bg2 Qc7
+22. f3 Qd8 23. Kd2 Bh3 24. Bf1 f6 25. e3 Rf8 26. b4 b5 27. Kd1 Qe8 28. Qg2 Nd7
+29. Rf2 Qb8 30. exd4 Qe8 31. bxa5 Nb8 32. Qh1 Qe4 33. Rc2 Rf7 34. Rxg6 Qd3+ 35.
+Rd2 Bg2 36. a6 Nc6 37. Bxd3 Bxh1 38. Re2 Rff8 39. Rxf6 Kg8 40. Rc2 Rf7 41. Rd6
+Rd7 42. a5 Kh8 43. Rxd5 Nb4 44. Nb1 h6 45. Be4 Rg8 46. Kc1 Kg7 47. Rxb5 Bg2 48.
+Rb8 Bxf3 49. Rc8 Rd5 50. Re8 Rxa5 51. Nd2 Na2+ 52. Kb1 Bd1 53. Bf3 Ra4 54. h3
+Bxf3 55. Nf1 Bd5 56. Rd8 Rxd8 57. Rb2 Ra8 58. Rb5 Rb4+ 59. Kxa2 Kf6 60. Ka1
+Bxc4 61. Rb6+ Kf5 62. a7 Rxb6 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "35"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. d3 e6 2. g4 Nc6 3. Bg5 b6 4. c3 d6 5. a4 Rb8 6. b3 h6 7. Bg2 e5 8. Bxd8 e4
+9. a5 Ba6 10. Nd2 f6 11. b4 g5 12. Nc4 Kf7 13. Rc1 Rc8 14. Qa4 exd3 15. h3 Nxa5
+16. Qxa5 d5 17. Qxb6 d4 18. Qxa7 dxe2 19. Bf1 Bb5 20. Rd1 exf1=Q+ 21. Kd2 Rh7
+22. Qa4 Bxb4 23. h4 h5 24. Qa2 Ra8 25. Re1 Qxc4 26. Re6 Rxa2+ 27. Ke1 Ba3 28.
+Re3 Qd5 29. gxh5 Bd7 30. Bxf6 Qe4 31. Re2 Qd3 32. Rh2 Bc8 33. Re4 Qf3 34. Bg7
+Bf8 35. Re2 Qf4 36. Bh8 Be6 37. f3 Qc1+ 38. Kf2 Ra1 39. Re1 Bd5 40. cxd4 Bc4
+41. Kg2 Bc5 42. Kg3 Ne7 43. Be5 Ba3 44. Kh3 Rh6 45. Rc2 Re6 46. Bg3 Nf5 47. Rd2
+Qc2 48. h6 Rb6 49. Ree2 Rb2 50. Re3 Kf8 51. Rf2 Bf7 52. Rxc2 Bb4 53. Bd6+ cxd6
+54. Re1 Rxe1 55. f4 Re5 56. Rf2 Rb5 57. Rg2 d5 58. Rd2 Ke8 59. Kg4 Ba5 60. Ne2
+gxf4 61. Nc1 Kf8 62. Ne2 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "36"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. Na3 Nc6 2. c3 e5 3. h3 Qf6 4. Nf3 a5 5. Ng1 Bxa3 6. d4 g6 7. b3 Qd8 8. Nf3
+Nge7 9. Rb1 a4 10. Bg5 Bb2 11. Ng1 Nb8 12. Bf4 Ng8 13. Bh2 Nf6 14. g3 Nc6 15.
+d5 b5 16. Qc1 Ra6 17. Rxb2 Ke7 18. Qe3 Rb6 19. a3 Nxd5 20. Rc2 Na7 21. Nf3 Nxc3
+22. Ra2 Nc6 23. Ng5 h5 24. f4 Qf8 25. Qxc3 Qe8 26. Nf3 Qd8 27. Qa5 Qe8 28. Kd2
+Qd8 29. fxe5 Nb8 30. Qxb5 Rh6 31. Ra1 Rf6 32. Rb1 Qg8 33. h4 d5 34. Qc5+ Ke6
+35. bxa4 Rxf3 36. Qg1 Rf4 37. Rb3 Rg4 38. Rb5 Bb7 39. Bh3 Nd7 40. Qc5 g5 41.
+Qd6+ Kf5 42. Qa6 Rh8 43. Rg1 c6 44. Qa5 Qh7 45. Qa7 cxb5 46. Ra1 Rd8 47. e6 Qg7
+48. Rd1 Qf6 49. Bg2 Ra8 50. hxg5 Kg6 51. Bf1 Rd4+ 52. Kc1 Kxg5 53. Bg1 Nb8 54.
+Qxa8 Qh6 55. Rd3 Qg7 56. Qa6 Ba8 57. g4 Qh8 58. Kb2 Kf4 59. Bf2 Qd8 60. a5 Qd7
+61. Be1 hxg4 62. Rf3+ *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "37"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. h4 h5 2. a4 b5 3. d4 Rh6 4. Be3 Rf6 5. Na3 g6 6. g3 Ba6 7. a5 Nh6 8. Nf3 Nf5
+9. Qd2 Nd6 10. Qc1 b4 11. Nb1 Nc8 12. Ng5 c6 13. c4 Rf3 14. Nd2 e5 15. dxe5 f5
+16. Qc2 Nb6 17. Nh7 Bxc4 18. a6 Bd6 19. Qd3 b3 20. Rc1 Na4 21. Bd4 Qxh4 22.
+exf3 Bb5 23. Qe4 Bxf1 24. Qxf5 Nc3 25. Nf6+ Qxf6 26. Bc5 Be7 27. Rb1 Nb5 28.
+Bxa7 Bh3 29. Nf1 Qf7 30. Rc1 Qf6 31. Be3 d6 32. Rxc6 Qf7 33. Bc1 Nxa6 34. Qf6
+Qe6 35. Nh2 Qg8 36. Rc4 Bxf6 37. Kd2 Bf5 38. e6 Qg7 39. e7 Bxe7 40. Rc8+ Rxc8
+41. g4 Rd8 42. Ke2 Qd4 43. f4 hxg4 44. Kf1 Qg7 45. Nf3 g5 46. Bd2 Qh7 47. Nd4
+Be4 48. Rh2 Nbc7 49. Bb4 gxf4 50. Ba5 Rb8 51. Rh6 Kf8 52. Bb6 Rxb6 53. Rh4 Bf3
+54. Ke1 Qf7 55. Kf1 Bg5 56. Kg1 Rc6 57. Rh7 Bd8 58. Rh8+ Qg8 59. Nc2 g3 60. Rh7
+Bg5 61. fxg3 Bf6 62. Rxc7 fxg3 63. Rb7 *
+
+[Event "Pawnstorage"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "38"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. e4 Nh6 2. Bd3 e6 3. Kf1 g5 4. Na3 Na6 5. Qe2 d6 6. f4 c5 7. fxg5 d5 8. Qf3
+Bg7 9. Bb5+ Kf8 10. Qh3 Qd7 11. Qd3 Qe7 12. Qxd5 Ng8 13. Bxa6 Nh6 14. Nh3 Ke8
+15. Qxe6 f6 16. e5 b5 17. Nb1 c4 18. Nc3 Ng8 19. Qb6 Qb7 20. Nf2 Kd7 21. a3 Ne7
+22. Nfd1 Qxb6 23. Nxb5 Kc6 24. g4 h5 25. d3 Qf2+ 26. Kxf2 Bf8 27. b4 Kb6 28.
+Be3+ Kc6 29. Bd4 fxe5 30. Bb7+ Kxb7 31. c3 Rh6 32. Bb6 Rh8 33. Nxa7 Rb8 34. Rg1
+Ka8 35. h3 Kb7 36. Bd4 Ra8 37. a4 Ng6 38. Bb6 Bf5 39. Nc6 Bc8 40. Na5+ Kxb6 41.
+Ra3 Bh6 42. Rg3 Rf8+ 43. Ke3 Ka6 44. b5+ Kb6 45. Nb2 Rf5 46. Nd1 Bb7 47. Kd2
+cxd3 48. Nc6 Rh8 49. a5+ Kxb5 50. Nd8 Rxd8 51. Ra1 Rf2+ 52. Kc1 Nh4 53. Rb1+
+Kxa5 54. c4 Rd5 55. Re3 Rf7 56. Rf3 Ng2 57. Rf2 d2+ 58. Kb2 Rc7 59. g6 Rcc5 60.
+Ka1 Bc8 61. Rb4 Rxc4 62. Rb6 Re4 63. Re2 Rb5 64. g7 Rf4 65. Rc6 Rd4 66. Rxc8 *
