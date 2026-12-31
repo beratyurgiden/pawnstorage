@@ -141,7 +141,7 @@ export function playCatch (box, done) {
         return
       }
       sheet(76 * u, 50 * u, '#f0364a')
-      pen.fillStyle = '#fff'; pen.textAlign = 'center'; pen.font = `900 ${17 * u}px Grandstander`
+      pen.fillStyle = '#fff'; pen.textAlign = 'center'; pen.font = `800 ${17 * u}px 'Baloo 2'`
       pen.fillText('STORAGE', 0, -2 * u, 66 * u); pen.fillText('FULL', 0, 17 * u)
     })
     const s = size(), still = calm.matches
@@ -154,7 +154,7 @@ export function playCatch (box, done) {
     pen.textAlign = 'center'; pen.lineJoin = 'round'
     for (const w of words) {
       pen.globalAlpha = Math.min(1, (0.9 - w.age) * 4)
-      pen.font = `900 ${26 * unit}px Grandstander`
+      pen.font = `800 ${26 * unit}px 'Baloo 2'`
       pen.lineWidth = 7 * unit; pen.strokeStyle = PAPER; pen.fillStyle = w.colour
       const half = pen.measureText(w.say).width / 2 + 8, at = Math.max(half, Math.min(wide - half, w.x))
       pen.strokeText(w.say, at, w.y); pen.fillText(w.say, at, w.y)

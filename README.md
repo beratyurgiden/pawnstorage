@@ -7,7 +7,7 @@ Google said my storage is full. So I put my photo in chess.
 ## [Try it here](https://beratyurgiden.github.io/pawnstorage/)
 
 1. **Give Piyo a photo.** Piyo is the octopus. He eats it.
-2. **Keep the games.** Your photo is now 38 chess games, legal from the first move to the last. Paste one into [chess.com's analysis board](https://www.chess.com/analysis) and it opens like any other.
+2. **Keep the games.** Your photo is now 38 chess games, legal from the first move to the last, in one file. Upload that file to a [Game Collection](https://www.chess.com/analysis/collections) on chess.com and your photo lives there.
 3. **Get your photo back.** Give him the games, in any order. Lost one? He can work it out.
 
 It is free, there is nothing to install, and nothing you give him leaves your browser. The photo above is in [`examples/photo.pgn`](examples/photo.pgn): open that file under "I have games".
@@ -34,14 +34,14 @@ So the bytes become one very large number. Divide it by the number of legal move
 
 - The moves are legal, not good. Anyone who plays chess sees that something is odd, so this hides *what* you say and not *that* you say something.
 - Without a password, anyone with this program can read the games. With one, the contents are locked with AES-GCM (the key comes from PBKDF2, 600,000 rounds). A forgotten password cannot be recovered.
-- It is made for the analysis board, one paste at a time. It does not log in, play or upload anything by itself. Please don't play these moves against people: they came for a game.
+- Tested with a real, free chess.com account: 38 games went into a collection, came back as one download, and gave the same photo, dot for dot. This page does not log in, play or upload anything by itself; you do that. Please don't play these moves against people: they came for a game.
 - A photo gets small and loses colours, so keep the real one too. A file that is not a picture, such as a `.zip` up to 64 KB, comes back exactly as it was.
 
 ## Inside
 
 `board.js` knows the rules, checked against the [known counts of positions](https://www.chessprogramming.org/Perft_Results). `pgn.js` reads and writes moves the way people do, `game.js` turns bytes into a game, `parcel.js` cuts things into games and mends them, `picture.js` and `file.js` prepare what goes in, `app.js` is the page, and `catch.js` is what happens when you poke Piyo too often.
 
-The lettering is Grandstander and Figtree (licences in `fonts/`).
+The lettering is Baloo 2 and Figtree (licences in `fonts/`).
 
 ## On your own computer
 

@@ -321,7 +321,7 @@ const MOVES = [
 ]
 const POKES = [ // how he takes it, from the first poke to the last
   ['happy', 'Hihi!'], ['happy', 'That tickles.'], ['happy', 'Again!'], ['idle', 'Okay, that is enough.'], ['idle', 'I am digesting here.'],
-  ['bored', 'Stop poking me.'], ['bored', 'I have eight arms, you know.'], ['sad', 'I will tell the king!'], ['hungry', 'Last warning…']
+  ['bored', 'Stop poking me.'], ['bored', 'I have six arms, you know.'], ['sad', 'I will tell the king!'], ['hungry', 'Last warning…']
 ]
 const calm = matchMedia('(prefers-reduced-motion: reduce)')
 let pokes = 0, calmDown, before, playing = false
